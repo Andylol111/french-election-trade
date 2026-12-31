@@ -13,7 +13,11 @@ Two versions of the report are in `report`:
 1. Buy EUR 25m of French ten-year bonds and sell about EUR 23.3m of German ones.
 2. The day after round 1, buy the same again if Mélenchon is in the runoff and the gap between the
    two yields is at least 170bp.
-3. Close on 21 May 2027, or the day after round 2 if Mélenchon wins.
+3. Close around 21 May 2027, or later if the gap is still wide. Close the day after round 2 if
+   Mélenchon wins.
+
+Before round 1, the trade closes if runoff polls put Mélenchon at 40%, and is reviewed if the gap
+passes about 200bp. The simulation always closes on 21 May and does not apply these two rules.
 
 ## Running it
 

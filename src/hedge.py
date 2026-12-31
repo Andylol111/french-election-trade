@@ -16,7 +16,7 @@ from simulation import BLOCK, DAYS, JUMPS, ROUND_1, ROUND_2, jump_to, results, s
 
 PURCHASES = 2      # the puts cover both
 SAFE_HAVEN = 40    # fall in the German yield if he wins, bp, in the third case
-LIMIT = 200        # gap before round 1 at which the trade is closed, bp
+LIMIT = 200        # gap before round 1 at which the trade is reviewed, bp
 POLL = 35          # his share against Le Pen in runoff polls, %
 
 

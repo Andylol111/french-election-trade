@@ -1,9 +1,9 @@
-gap after round 1,case,cost,average,if he wins,makes money,"Sharpe ratio, yearly",average on cash
-170,no puts,0.0,0.356,-7.46,0.795,0.343,0.024
-170,German yields unchanged,0.277,0.23,-3.347,0.684,0.395,0.015
-170,German yields move,0.277,0.257,-3.386,0.697,0.411,0.017
-170,and fall 40bp if he wins,0.277,0.215,-4.615,0.696,0.294,0.014
-185,no puts,0.0,0.5,-7.175,0.847,0.491,0.033
-185,German yields unchanged,0.277,0.374,-3.062,0.754,0.662,0.025
-185,German yields move,0.277,0.401,-3.102,0.765,0.658,0.027
-185,and fall 40bp if he wins,0.277,0.359,-4.33,0.765,0.503,0.024
+gap after round 1,case,cost,average,if he wins,makes money
+170,no puts,0.0,0.356,-7.46,0.795
+170,German yields unchanged,0.277,0.23,-3.347,0.684
+170,German yields move,0.277,0.257,-3.386,0.697
+170,and fall 40bp if he wins,0.277,0.215,-4.615,0.696
+185,no puts,0.0,0.5,-7.175,0.847
+185,German yields unchanged,0.277,0.374,-3.062,0.754
+185,German yields move,0.277,0.401,-3.102,0.765
+185,and fall 40bp if he wins,0.277,0.359,-4.33,0.765

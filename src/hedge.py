@@ -14,7 +14,6 @@ from common import DEALING, DURATION, GAP_NOW, RESULTS, SIZE, save, yields
 from market_view import options, price_per_bp
 from simulation import BLOCK, DAYS, JUMPS, ROUND_1, ROUND_2, jump_to, results, simulate, value
 
-CASH = 15          # EUR m kept behind the trade
 PURCHASES = 2      # the puts cover both
 SAFE_HAVEN = 40    # fall in the German yield if he wins, bp, in the third case
 LIMIT = 200        # gap before round 1 at which the trade is closed, bp
@@ -26,10 +25,6 @@ def german_moves(n):
     d, rng = d - d.mean(), np.random.default_rng(77)
     start = rng.integers(0, len(d) - BLOCK, (n, DAYS // BLOCK + 1))
     return d[(start[:, :, None] + np.arange(BLOCK)).reshape(n, -1)[:, :DAYS]].cumsum(axis=1)
-
-
-def sharpe(x):
-    return x.mean() / x.std() * (365 / 149) ** .5
 
 
 def puts(run):
@@ -45,17 +40,15 @@ def puts(run):
     rows = []
     for j in JUMPS:
         x, gap = results(run, j), jump_to(run, j)[row, close]
-        rows.append((j, "no puts", 0, x.mean(), x[his].mean(), (x > 0).mean(), sharpe(x),
-                     x.mean() / CASH))
+        rows.append((j, "no puts", 0, x.mean(), x[his].mean(), (x > 0).mean()))
         for name, move in cases.items():
             payoff = np.maximum(strike - forward * np.exp(-k * (gap + move)), 0)
             y = x + (payoff - price) * contracts / 1000
             rows.append((j, name, price * contracts / 1000, y.mean(), y[his].mean(),
-                         (y > 0).mean(), sharpe(y), y.mean() / CASH))
+                         (y > 0).mean()))
     print(f"\nPut at {strike}, price {price}, {contracts:.0f} contracts")
     return pd.DataFrame(rows, columns=["gap after round 1", "case", "cost", "average",
-                                       "if he wins", "makes money", "Sharpe ratio, yearly",
-                                       "average on cash"])
+                                       "if he wins", "makes money"])
 
 
 def early_exit(run):

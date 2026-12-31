@@ -127,11 +127,9 @@ def main():
     for j in JUMPS:
         x, his = results(run, j), run["melenchon"]
         lost, kept = x[his].mean(), x[~his].mean()
-        rows.append((j, kept / (kept - lost), np.percentile(x[his], 10), np.percentile(x[his], 90),
-                     x.mean() / x.std() * (365 / 149) ** .5))
+        rows.append((j, kept / (kept - lost), np.percentile(x[his], 10), np.percentile(x[his], 90)))
     save(pd.DataFrame(rows, columns=["gap after round 1", "break-even chance",
-                                     "his wins, worst 1 in 10", "his wins, best 1 in 10",
-                                     "Sharpe ratio, yearly"]), "risk")
+                                     "his wins, worst 1 in 10", "his wins, best 1 in 10"]), "risk")
 
     winner = np.select([run["mainstream"], run["le_pen"]], ["mainstream", "Le Pen"], "Mélenchon")
     close = np.where(run["melenchon"], ROUND_2, DAYS - 1)

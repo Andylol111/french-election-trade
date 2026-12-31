@@ -1,0 +1,25 @@
+country,vote,last_round,feared,happened
+FR,2002-04-21,2002-05-05,"Le Pen, runoff surprise",no
+NL,2012-09-12,2012-09-12,"Socialist Party, euro critics",no
+IT,2013-02-24,2013-02-24,"Five Star, deadlock",yes
+PT,2015-10-04,2015-10-04,left alliance,yes
+ES,2015-12-20,2015-12-20,Podemos,no
+ES,2016-06-26,2016-06-26,Podemos in second place,no
+AT,2016-12-04,2016-12-04,Hofer,no
+IT,2016-12-04,2016-12-04,referendum defeat,yes
+NL,2017-03-15,2017-03-15,Wilders,no
+FR,2017-04-23,2017-05-07,Le Pen or Mélenchon,no
+IT,2018-03-04,2018-03-04,Five Star and League,yes
+ES,2019-04-28,2019-04-28,Vox in government,no
+IE,2020-02-08,2020-02-08,Sinn Fein,no
+FR,2022-04-10,2022-04-24,Le Pen,no
+IT,2022-09-25,2022-09-25,Meloni,yes
+ES,2023-07-23,2023-07-23,Vox in government,no
+NL,2023-11-22,2023-11-22,Wilders,yes
+PT,2024-03-10,2024-03-10,Chega,no
+BE,2024-06-09,2024-06-09,Vlaams Belang first,no
+FR,2024-06-30,2024-07-07,National Rally majority,no
+AT,2024-09-29,2024-09-29,Freedom Party first,yes
+PT,2025-05-18,2025-05-18,Chega,no
+NL,2025-10-29,2025-10-29,Wilders again,no
+PT,2026-02-08,2026-02-08,Ventura,no

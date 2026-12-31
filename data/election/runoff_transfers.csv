@@ -1,0 +1,41 @@
+opponent,voters_of,to_opponent,to_le_pen
+Mélenchon,Mélenchon,94,2
+Mélenchon,Small left,45,7
+Mélenchon,Glucksmann,32,8
+Mélenchon,Villepin,13,33
+Mélenchon,Philippe,11,29
+Mélenchon,Retailleau,9,40
+Mélenchon,Lisnard,8,48
+Mélenchon,Le Pen,1,99
+Mélenchon,Zemmour,1,90
+Mélenchon,Dupont-Aignan,3,80
+Lisnard,Mélenchon,24,6
+Lisnard,Small left,30,6
+Lisnard,Glucksmann,34,6
+Lisnard,Villepin,50,12
+Lisnard,Philippe,59,14
+Lisnard,Retailleau,75,10
+Lisnard,Lisnard,97,2
+Lisnard,Le Pen,3,95
+Lisnard,Zemmour,12,80
+Lisnard,Dupont-Aignan,15,70
+Philippe,Mélenchon,24,6
+Philippe,Small left,30,6
+Philippe,Glucksmann,34,6
+Philippe,Villepin,50,12
+Philippe,Philippe,97,2
+Philippe,Retailleau,65,14
+Philippe,Lisnard,59,17
+Philippe,Le Pen,3,95
+Philippe,Zemmour,12,80
+Philippe,Dupont-Aignan,15,70
+Glucksmann,Mélenchon,45,6
+Glucksmann,Small left,60,6
+Glucksmann,Glucksmann,97,1
+Glucksmann,Villepin,50,14
+Glucksmann,Philippe,45,17
+Glucksmann,Retailleau,25,30
+Glucksmann,Lisnard,22,38
+Glucksmann,Le Pen,3,95
+Glucksmann,Zemmour,12,80
+Glucksmann,Dupont-Aignan,15,70

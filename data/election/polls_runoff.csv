@@ -1,0 +1,1989 @@
+year,candidate,opponent,date,share,pollster,days_before_vote
+2002,Chirac,Le Pen,2002-05-03,80.0,CSA,2
+2002,Chirac,Le Pen,2002-05-02,79.0,Ipsos,3
+2002,Chirac,Le Pen,2002-04-27,78.0,Ipsos,8
+2002,Chirac,Le Pen,2002-04-24,81.0,CSA,11
+2002,Chirac,Le Pen,2002-04-21,77.0,CSA,14
+2002,Chirac,Le Pen,2002-04-21,80.0,Ipsos,14
+2002,Chirac,Le Pen,2002-04-21,78.0,Sofres,14
+2002,Jospin,Chirac,2002-04-18,50.0,BVA,17
+2002,Jospin,Chirac,2002-04-18,50.0,CSA,17
+2002,Jospin,Chirac,2002-04-18,49.0,Ipsos,17
+2002,Jospin,Chirac,2002-04-18,50.0,Sofres,17
+2002,Jospin,Chirac,2002-04-17,49.0,Louis Harris,18
+2002,Jospin,Chirac,2002-04-16,49.0,Ipsos,19
+2002,Jospin,Chirac,2002-04-15,49.0,Sofres,20
+2002,Jospin,Chirac,2002-04-13,49.0,Ifop,22
+2002,Jospin,Chirac,2002-04-13,50.0,BVA,22
+2002,Jospin,Chirac,2002-04-12,49.5,Ifop,23
+2002,Jospin,Chirac,2002-04-11,48.0,CSA,24
+2002,Jospin,Chirac,2002-04-11,50.0,Sofres,24
+2002,Jospin,Chirac,2002-04-06,48.5,Ifop,29
+2002,Jospin,Chirac,2002-04-06,49.0,Ipsos,29
+2002,Jospin,Chirac,2002-04-06,52.0,BVA,29
+2002,Jospin,Chirac,2002-04-05,51.0,Sofres*,30
+2002,Jospin,Chirac,2002-04-04,50.0,CSA,31
+2002,Jospin,Chirac,2002-04-04,49.0,Sofres,31
+2002,Jospin,Chirac,2002-03-30,49.0,Ipsos,36
+2002,Jospin,Chirac,2002-03-30,51.0,Louis Harris,36
+2002,Jospin,Chirac,2002-03-30,52.0,BVA,36
+2002,Jospin,Chirac,2002-03-29,51.0,Ifop,37
+2002,Jospin,Chirac,2002-03-28,50.5,CSA,38
+2002,Jospin,Chirac,2002-03-28,52.0,Sofres,38
+2002,Jospin,Chirac,2002-03-28,51.0,Sofres,38
+2002,Jospin,Chirac,2002-03-24,50.0,Ifop,42
+2002,Jospin,Chirac,2002-03-23,50.0,Ipsos,43
+2002,Jospin,Chirac,2002-03-23,51.0,Sofres,43
+2002,Jospin,Chirac,2002-03-23,52.0,BVA,43
+2002,Jospin,Chirac,2002-03-22,50.0,Ifop,44
+2002,Jospin,Chirac,2002-03-21,50.0,CSA,45
+2002,Jospin,Chirac,2002-03-16,51.5,Ifop,50
+2002,Jospin,Chirac,2002-03-16,50.0,Ipsos,50
+2002,Jospin,Chirac,2002-03-16,51.0,BVA,50
+2002,Jospin,Chirac,2002-03-16,51.0,Sofres,50
+2002,Jospin,Chirac,2002-03-15,50.5,Sofres,51
+2002,Jospin,Chirac,2002-03-14,51.0,CSA,52
+2002,Jospin,Chirac,2002-03-09,51.0,Ipsos,57
+2002,Jospin,Chirac,2002-03-09,52.0,Louis Harris,57
+2002,Jospin,Chirac,2002-03-09,51.5,Sofres,57
+2002,Jospin,Chirac,2002-03-02,50.0,Ipsos,64
+2002,Jospin,Chirac,2002-03-02,52.0,BVA,64
+2002,Jospin,Chirac,2002-03-01,51.0,Ifop,65
+2002,Jospin,Chirac,2002-02-28,52.0,CSA,66
+2002,Jospin,Chirac,2002-02-28,51.0,Sofres,66
+2002,Jospin,Chirac,2002-02-23,51.0,Ifop,71
+2002,Jospin,Chirac,2002-02-23,49.0,Ipsos,71
+2002,Jospin,Chirac,2002-02-23,51.0,Sofres,71
+2002,Jospin,Chirac,2002-02-22,50.0,Ifop,72
+2002,Jospin,Chirac,2002-02-16,47.0,Ipsos,78
+2002,Jospin,Chirac,2002-02-16,50.0,BVA,78
+2002,Jospin,Chirac,2002-02-15,50.0,Sofres,79
+2002,Jospin,Chirac,2002-02-14,47.0,CSA,80
+2002,Jospin,Chirac,2002-02-12,47.0,Ipsos,82
+2002,Jospin,Chirac,2002-02-09,49.0,Ipsos,85
+2002,Jospin,Chirac,2002-02-08,48.0,Ifop,86
+2002,Jospin,Chirac,2002-02-02,49.0,Ipsos,92
+2002,Jospin,Chirac,2002-02-02,51.0,Louis Harris,92
+2002,Jospin,Chirac,2002-02-02,50.0,Sofres,92
+2002,Jospin,Chirac,2002-02-02,51.0,BVA,92
+2002,Jospin,Chirac,2002-02-01,50.0,Ifop,93
+2002,Jospin,Chirac,2002-01-30,48.0,CSA,95
+2002,Jospin,Chirac,2002-01-26,48.0,Ipsos,99
+2002,Jospin,Chirac,2002-01-18,49.0,Ifop,107
+2002,Jospin,Chirac,2002-01-17,47.0,CSA,108
+2002,Jospin,Chirac,2002-01-12,48.0,Ipsos,113
+2002,Jospin,Chirac,2002-01-12,49.0,Sofres,113
+2002,Jospin,Chirac,2002-01-11,48.0,Ifop,114
+2002,Jospin,Chirac,2002-01-05,49.0,Sofres,120
+2002,Jospin,Chirac,2002-01-05,48.0,Ipsos,120
+2002,Jospin,Chirac,2002-01-05,49.0,Louis Harris,120
+2002,Jospin,Chirac,2002-01-05,52.0,BVA,120
+2002,Jospin,Chirac,2002-01-04,47.0,CSA,121
+2002,Jospin,Chirac,2001-12-15,49.0,Sofres,141
+2002,Jospin,Chirac,2001-12-12,48.0,CSA,144
+2002,Jospin,Chirac,2001-12-08,49.0,Ipsos,148
+2002,Jospin,Chirac,2001-12-07,48.0,Sofres,149
+2002,Jospin,Chirac,2001-12-01,50.0,BVA,155
+2002,Jospin,Chirac,2001-11-30,49.0,Ifop,156
+2002,Jospin,Chirac,2001-11-23,49.0,Sofres,163
+2002,Jospin,Chirac,2001-11-15,47.0,CSA,171
+2002,Jospin,Chirac,2001-11-10,47.0,Ipsos,176
+2002,Jospin,Chirac,2001-10-27,49.0,BVA,190
+2002,Jospin,Chirac,2001-10-20,48.0,Ipsos,197
+2002,Jospin,Chirac,2001-10-20,48.0,Sofres,197
+2002,Jospin,Chirac,2001-10-18,47.0,CSA,199
+2002,Jospin,Chirac,2001-10-12,49.0,Ifop,205
+2002,Jospin,Chirac,2001-09-29,49.0,BVA,218
+2002,Jospin,Chirac,2001-09-12,47.0,CSA,235
+2002,Jospin,Chirac,2001-09-08,51.0,Sofres,239
+2002,Jospin,Chirac,2001-09-01,49.0,BVA,246
+2002,Jospin,Chirac,2001-07-17,47.0,CSA,292
+2002,Jospin,Chirac,2001-07-07,52.0,BVA,302
+2002,Jospin,Chirac,2001-07-06,50.0,Ifop,303
+2002,Jospin,Chirac,2001-06-23,51.0,Sofres,316
+2002,Jospin,Chirac,2001-06-21,48.0,CSA,318
+2002,Jospin,Chirac,2001-06-16,49.0,BVA,323
+2002,Jospin,Chirac,2001-06-09,48.0,Ipsos,330
+2002,Jospin,Chirac,2001-05-30,49.0,CSA,340
+2002,Jospin,Chirac,2001-05-16,50.0,Sofres,354
+2002,Jospin,Chirac,2001-05-12,51.0,BVA,358
+2002,Jospin,Chirac,2001-04-27,47.0,CSA,373
+2002,Jospin,Chirac,2001-04-27,51.0,Ifop,373
+2002,Jospin,Chirac,2001-04-21,52.0,BVA,379
+2002,Jospin,Chirac,2001-03-29,52.0,Sofres,402
+2002,Jospin,Chirac,2001-03-26,49.0,CSA,405
+2002,Jospin,Chirac,2001-03-24,52.0,BVA,407
+2002,Jospin,Chirac,2001-02-24,52.0,BVA,435
+2002,Jospin,Chirac,2001-02-16,51.0,Ifop,443
+2002,Jospin,Chirac,2001-02-10,51.0,Ipsos,449
+2002,Jospin,Chirac,2001-02-03,53.0,Sofres,456
+2002,Jospin,Chirac,2001-02-03,54.0,BVA,456
+2002,Jospin,Chirac,2001-01-13,51.0,BVA,477
+2002,Jospin,Chirac,2001-01-06,54.0,CSA,484
+2002,Jospin,Chirac,2000-12-05,49.0,Ipsos,516
+2002,Jospin,Chirac,2000-12-02,51.0,BVA,519
+2002,Jospin,Chirac,2000-12-01,51.0,Ifop,520
+2002,Jospin,Chirac,2000-11-15,49.0,CSA,536
+2002,Jospin,Chirac,2000-11-10,53.0,BVA,541
+2002,Jospin,Chirac,2000-10-13,52.0,Sofres,569
+2002,Jospin,Chirac,2000-10-08,49.0,BVA,574
+2002,Jospin,Chirac,2000-09-30,51.0,Ipsos,582
+2002,Jospin,Chirac,2000-09-25,49.0,Ifop,587
+2002,Jospin,Chirac,2000-09-09,45.0,BVA,603
+2002,Jospin,Chirac,2000-09-07,48.0,CSA,605
+2002,Jospin,Chirac,2000-09-04,49.0,Ifop,608
+2002,Jospin,Chirac,2000-07-22,49.0,BVA,652
+2002,Jospin,Chirac,2000-07-07,47.0,Ifop,667
+2002,Jospin,Chirac,2000-06-29,51.0,CSA,675
+2002,Jospin,Chirac,2000-06-17,50.0,BVA,687
+2002,Jospin,Chirac,2000-05-13,47.0,BVA,722
+2002,Jospin,Chirac,2000-05-13,47.0,CSA,722
+2002,Jospin,Chirac,2000-04-29,48.0,Ipsos,736
+2002,Jospin,Chirac,2000-04-28,47.0,Ifop,737
+2002,Jospin,Chirac,2000-04-15,49.0,BVA,750
+2002,Jospin,Chirac,2000-03-18,50.5,BVA,778
+2002,Jospin,Chirac,2000-03-11,47.0,Ipsos,785
+2002,Jospin,Chirac,2000-02-29,48.0,CSA,796
+2002,Jospin,Chirac,2000-02-19,51.0,BVA,806
+2002,Jospin,Chirac,2000-01-15,51.0,BVA,841
+2002,Jospin,Chirac,2000-01-07,51.0,Ifop,849
+2002,Jospin,Chirac,2000-01-05,52.0,CSA,851
+2002,Jospin,Chirac,1999-12-29,53.0,Sofres,858
+2002,Jospin,Chirac,1999-12-11,53.0,BVA,876
+2002,Jospin,Chirac,1999-11-20,51.0,BVA,897
+2002,Jospin,Chirac,1999-11-04,52.0,CSA,913
+2002,Jospin,Chirac,1999-10-16,51.0,BVA,932
+2002,Jospin,Chirac,1999-09-18,52.0,BVA,960
+2002,Jospin,Chirac,1999-09-02,50.0,CSA,976
+2002,Jospin,Chirac,1999-07-17,48.0,BVA,1023
+2002,Jospin,Chirac,1999-07-02,51.0,CSA,1038
+2002,Jospin,Chirac,1999-05-07,46.0,CSA,1094
+2002,Jospin,Chirac,1999-04-30,50.0,Ifop,1101
+2002,Jospin,Chirac,1999-03-06,50.0,CSA,1156
+2002,Jospin,Chirac,1999-01-04,47.0,Ifop,1217
+2002,Jospin,Chirac,1998-12-19,49.0,CSA,1233
+2002,Jospin,Chirac,1998-12-13,49.0,BVA,1239
+2002,Jospin,Chirac,1998-12-05,47.0,Ifop,1247
+2002,Jospin,Chirac,1998-10-24,50.0,CSA,1289
+2002,Jospin,Chirac,1998-08-22,51.0,CSA,1352
+2002,Jospin,Chirac,1998-04-04,51.0,Ifop,1492
+2002,Jospin,Chirac,1997-12-06,56.0,BVA,1611
+2002,Jospin,Chirac,1997-10-17,53.0,Ifop,1661
+2002,Jospin,Chirac,1997-08-18,51.0,CSA,1721
+2002,Jospin,Chirac,1996-04-19,49.0,CSA,2207
+2002,Jospin,Chirac,1996-04-27,53.0,BVA,2199
+2007,Royal,Sarkozy,2007-05-04,45.0,BVA[permanent dead l,2
+2007,Royal,Sarkozy,2007-05-04,45.0,Ipsos Archived 15 De,2
+2007,Royal,Sarkozy,2007-05-03,47.0,CSA,3
+2007,Royal,Sarkozy,2007-05-03,47.0,Ifop-Fiducial,3
+2007,Royal,Sarkozy,2007-05-03,45.5,TNS Sofres[permanent,3
+2007,Royal,Sarkozy,2007-05-03,46.0,Ipsos,3
+2007,Royal,Sarkozy,2007-05-03,46.0,OpinionWay,3
+2007,Royal,Sarkozy,2007-05-02,46.5,Ipsos,4
+2007,Royal,Sarkozy,2007-05-01,46.5,Ipsos,5
+2007,Royal,Sarkozy,2007-04-30,48.0,BVA[permanent dead l,6
+2007,Royal,Sarkozy,2007-04-30,47.0,Ipsos,6
+2007,Royal,Sarkozy,2007-04-28,47.0,Ifop,8
+2007,Royal,Sarkozy,2007-04-28,48.0,LH2,8
+2007,Royal,Sarkozy,2007-04-28,47.5,Ipsos,8
+2007,Royal,Sarkozy,2007-04-27,47.5,Ifop-Fiducial,9
+2007,Royal,Sarkozy,2007-04-27,48.0,TNS Sofres[permanent,9
+2007,Royal,Sarkozy,2007-04-27,47.5,Ipsos,9
+2007,Royal,Sarkozy,2007-04-26,47.0,Ipsos,10
+2007,Royal,Sarkozy,2007-04-25,48.0,CSA,11
+2007,Royal,Sarkozy,2007-04-25,47.0,Ifop-Fiducial,11
+2007,Royal,Sarkozy,2007-04-25,47.0,Ipsos,11
+2007,Royal,Sarkozy,2007-04-24,47.0,BVA[permanent dead l,12
+2007,Royal,Sarkozy,2007-04-24,46.5,Ipsos,12
+2007,Royal,Sarkozy,2007-04-24,49.0,TNS Sofres Archived ,12
+2007,Royal,Sarkozy,2007-04-23,46.0,Ipsos,13
+2007,Royal,Sarkozy,2007-04-22,48.0,BVA[permanent dead l,14
+2007,Royal,Sarkozy,2007-04-22,46.5,CSA,14
+2007,Royal,Sarkozy,2007-04-22,46.0,Ifop-Fiducial,14
+2007,Royal,Sarkozy,2007-04-22,46.0,Ipsos,14
+2007,Royal,Sarkozy,2007-04-22,46.0,LH2,14
+2007,Royal,Sarkozy,2007-04-20,48.0,BVA[permanent dead l,16
+2007,Royal,Sarkozy,2007-04-20,50.0,CSA,16
+2007,Royal,Sarkozy,2007-04-20,46.5,Ipsos,16
+2007,Royal,Sarkozy,2007-04-19,50.0,CSA,17
+2007,Royal,Sarkozy,2007-04-19,46.5,Ipsos,17
+2007,Royal,Sarkozy,2007-04-19,47.0,TNS Sofres[permanent,17
+2007,Royal,Sarkozy,2007-04-19,49.0,Ifop-Fiducial,17
+2007,Royal,Sarkozy,2007-04-18,46.5,Ipsos,18
+2007,Royal,Sarkozy,2007-04-17,47.0,BVA[permanent dead l,19
+2007,Royal,Sarkozy,2007-04-17,47.0,Ipsos,19
+2007,Royal,Sarkozy,2007-04-17,49.0,TNS Sofres[permanent,19
+2007,Royal,Sarkozy,2007-04-16,50.0,CSA,20
+2007,Royal,Sarkozy,2007-04-16,47.0,Ifop,20
+2007,Royal,Sarkozy,2007-04-16,48.0,Ipsos,20
+2007,Royal,Sarkozy,2007-04-15,49.0,LH2,21
+2007,Royal,Sarkozy,2007-04-14,47.0,Ipsos Archived 15 De,22
+2007,Royal,Sarkozy,2007-04-13,47.0,Ifop,23
+2007,Royal,Sarkozy,2007-04-13,46.5,Ipsos,23
+2007,Royal,Sarkozy,2007-04-12,49.0,CSA,24
+2007,Royal,Sarkozy,2007-04-12,48.0,TNS Sofres[permanent,24
+2007,Royal,Sarkozy,2007-04-12,46.0,Ipsos,24
+2007,Royal,Sarkozy,2007-04-11,48.0,CSA,25
+2007,Royal,Sarkozy,2007-04-11,46.5,Ipsos,25
+2007,Royal,Sarkozy,2007-04-10,45.0,BVA[permanent dead l,26
+2007,Royal,Sarkozy,2007-04-10,46.5,Ipsos,26
+2007,Royal,Sarkozy,2007-04-09,46.0,Ipsos,27
+2007,Royal,Sarkozy,2007-04-07,48.0,LH2,29
+2007,Royal,Sarkozy,2007-04-07,46.0,Ipsos,29
+2007,Royal,Sarkozy,2007-04-06,46.0,Ifop,30
+2007,Royal,Sarkozy,2007-04-06,46.0,Ipsos,30
+2007,Royal,Sarkozy,2007-04-05,48.0,CSA,31
+2007,Royal,Sarkozy,2007-04-05,46.0,TNS Sofres[permanent,31
+2007,Royal,Sarkozy,2007-04-05,46.0,Ipsos,31
+2007,Royal,Sarkozy,2007-04-04,46.0,Ipsos,32
+2007,Royal,Sarkozy,2007-04-03,46.0,BVA[permanent dead l,33
+2007,Royal,Sarkozy,2007-04-03,46.0,Ipsos,33
+2007,Royal,Sarkozy,2007-04-02,48.0,Ifop,34
+2007,Royal,Sarkozy,2007-04-02,46.0,Ipsos,34
+2007,Royal,Sarkozy,2007-03-31,49.0,LH2,36
+2007,Royal,Sarkozy,2007-03-31,46.5,Ipsos,36
+2007,Royal,Sarkozy,2007-03-30,46.0,Ipsos,37
+2007,Royal,Sarkozy,2007-03-29,48.0,CSA,38
+2007,Royal,Sarkozy,2007-03-29,48.0,TNS Sofres Archived ,38
+2007,Royal,Sarkozy,2007-03-29,46.5,Ipsos Archived 15 De,38
+2007,Royal,Sarkozy,2007-03-28,46.0,Ifop-Fiducial,39
+2007,Royal,Sarkozy,2007-03-28,46.5,Ipsos,39
+2007,Royal,Sarkozy,2007-03-27,49.0,BVA[permanent dead l,40
+2007,Royal,Sarkozy,2007-03-27,47.0,Ipsos Archived 30 Se,40
+2007,Royal,Sarkozy,2007-03-26,46.5,Ipsos Archived 19 Au,41
+2007,Royal,Sarkozy,2007-03-24,49.0,LH2,43
+2007,Royal,Sarkozy,2007-03-24,47.0,Ipsos[permanent dead,43
+2007,Royal,Sarkozy,2007-03-23,48.0,Ifop,44
+2007,Royal,Sarkozy,2007-03-23,47.0,Ipsos Archived 15 De,44
+2007,Royal,Sarkozy,2007-03-22,50.0,CSA,45
+2007,Royal,Sarkozy,2007-03-22,48.0,TNS Sofres[permanent,45
+2007,Royal,Sarkozy,2007-03-22,46.0,Ipsos Archived 15 De,45
+2007,Royal,Sarkozy,2007-03-21,47.0,Ipsos Archived 18 Ju,46
+2007,Royal,Sarkozy,2007-03-20,46.0,BVA[permanent dead l,47
+2007,Royal,Sarkozy,2007-03-20,48.0,Ipsos Archived 15 De,47
+2007,Royal,Sarkozy,2007-03-19,47.0,Ifop,48
+2007,Royal,Sarkozy,2007-03-19,48.0,Ipsos Archived 18 Ju,48
+2007,Royal,Sarkozy,2007-03-17,48.5,Ifop,50
+2007,Royal,Sarkozy,2007-03-17,48.0,LH2,50
+2007,Royal,Sarkozy,2007-03-17,48.0,Ipsos Archived 15 De,50
+2007,Royal,Sarkozy,2007-03-16,47.0,Ipsos,51
+2007,Royal,Sarkozy,2007-03-15,46.0,TNS Sofres[permanent,52
+2007,Royal,Sarkozy,2007-03-15,46.5,Ipsos Archived 30 Se,52
+2007,Royal,Sarkozy,2007-03-14,47.0,CSA,53
+2007,Royal,Sarkozy,2007-03-14,47.0,Ipsos Archived 15 De,53
+2007,Royal,Sarkozy,2007-03-13,49.0,BVA[permanent dead l,54
+2007,Royal,Sarkozy,2007-03-13,47.5,Ipsos Archived 19 Au,54
+2007,Royal,Sarkozy,2007-03-12,47.5,Ipsos,55
+2007,Royal,Sarkozy,2007-03-10,48.0,LH2,57
+2007,Royal,Sarkozy,2007-03-10,46.5,Ipsos Archived 15 De,57
+2007,Royal,Sarkozy,2007-03-09,46.5,Ipsos Archived 15 De,58
+2007,Royal,Sarkozy,2007-03-08,48.0,TNS Sofres[permanent,59
+2007,Royal,Sarkozy,2007-03-08,47.0,Ipsos Archived 15 De,59
+2007,Royal,Sarkozy,2007-03-07,47.0,CSA,60
+2007,Royal,Sarkozy,2007-03-07,47.0,Ipsos Archived 15 De,60
+2007,Royal,Sarkozy,2007-03-06,47.0,BVA[permanent dead l,61
+2007,Royal,Sarkozy,2007-03-06,46.0,Ipsos Archived 5 Dec,61
+2007,Royal,Sarkozy,2007-03-05,46.0,Ipsos Archived 19 Au,62
+2007,Royal,Sarkozy,2007-03-03,48.0,LH2,64
+2007,Royal,Sarkozy,2007-03-03,45.5,Ipsos,64
+2007,Royal,Sarkozy,2007-03-02,46.0,Ipsos,65
+2007,Royal,Sarkozy,2007-03-01,46.0,TNS Sofres[permanent,66
+2007,Royal,Sarkozy,2007-03-01,46.5,Ipsos,66
+2007,Royal,Sarkozy,2007-02-28,48.0,CSA,67
+2007,Royal,Sarkozy,2007-02-28,46.5,Ipsos,67
+2007,Royal,Sarkozy,2007-02-27,47.0,BVA[permanent dead l,68
+2007,Royal,Sarkozy,2007-02-26,48.0,Ifop,69
+2007,Royal,Sarkozy,2007-02-26,49.0,Ifop*,69
+2007,Royal,Sarkozy,2007-02-24,47.0,Ipsos Archived 14 De,71
+2007,Royal,Sarkozy,2007-02-24,50.0,LH2,71
+2007,Royal,Sarkozy,2007-02-23,49.5,Ifop,72
+2007,Royal,Sarkozy,2007-02-20,49.0,CSA,75
+2007,Royal,Sarkozy,2007-02-20,48.0,BVA[permanent dead l,75
+2007,Royal,Sarkozy,2007-02-17,46.0,Ipsos Archived 19 Au,78
+2007,Royal,Sarkozy,2007-02-17,46.0,LH2,78
+2007,Royal,Sarkozy,2007-02-15,45.0,CSA,80
+2007,Royal,Sarkozy,2007-02-15,45.0,TNS Sofres[permanent,80
+2007,Royal,Sarkozy,2007-02-15,47.0,Ifop-Fiducial,80
+2007,Royal,Sarkozy,2007-02-12,47.0,BVA[permanent dead l,83
+2007,Royal,Sarkozy,2007-02-12,46.0,CSA,83
+2007,Royal,Sarkozy,2007-02-12,46.0,Ifop,83
+2007,Royal,Sarkozy,2007-02-12,47.0,Ipsos Archived 19 Au,83
+2007,Royal,Sarkozy,2007-02-10,46.0,Ipsos Archived 15 De,85
+2007,Royal,Sarkozy,2007-02-10,47.0,LH2,85
+2007,Royal,Sarkozy,2007-02-08,48.0,BVA[permanent dead l,87
+2007,Royal,Sarkozy,2007-02-08,46.0,TNS Sofres[permanent,87
+2007,Royal,Sarkozy,2007-02-03,47.0,Ipsos Archived 18 Ju,92
+2007,Royal,Sarkozy,2007-02-03,48.0,LH2,92
+2007,Royal,Sarkozy,2007-02-01,47.0,TNS Sofres[permanent,94
+2007,Royal,Sarkozy,2007-01-31,47.0,CSA,95
+2007,Royal,Sarkozy,2007-01-27,46.0,Ipsos Archived 18 Ju,99
+2007,Royal,Sarkozy,2007-01-26,48.0,Ifop,100
+2007,Royal,Sarkozy,2007-01-23,48.0,BVA[permanent dead l,103
+2007,Royal,Sarkozy,2007-01-20,48.0,Ipsos Archived 18 Ju,106
+2007,Royal,Sarkozy,2007-01-20,49.0,Ifop-Fiducial,106
+2007,Royal,Sarkozy,2007-01-18,48.0,TNS Sofres[permanent,108
+2007,Royal,Sarkozy,2007-01-17,48.0,CSA,109
+2007,Royal,Sarkozy,2007-01-15,48.0,Ifop,111
+2007,Royal,Sarkozy,2007-01-12,52.0,TNS Sofres[permanent,114
+2007,Royal,Sarkozy,2007-01-06,50.0,Ipsos Archived 24 Ja,120
+2007,Royal,Sarkozy,2007-01-05,50.5,Ifop,121
+2007,Royal,Sarkozy,2007-01-03,52.0,CSA,123
+2007,Royal,Sarkozy,2006-12-15,50.0,Ifop-Fiducial,142
+2007,Royal,Sarkozy,2006-12-12,51.0,BVA[permanent dead l,145
+2007,Royal,Sarkozy,2006-12-09,50.0,Ipsos Archived 15 De,148
+2007,Royal,Sarkozy,2006-12-02,49.0,Ipsos Archived 14 De,155
+2007,Royal,Sarkozy,2006-12-01,50.0,Ifop,156
+2007,Royal,Sarkozy,2006-11-22,53.0,CSA,165
+2007,Royal,Sarkozy,2006-11-18,51.0,Ifop,169
+2007,Royal,Sarkozy,2006-11-11,50.0,Ipsos Archived 15 De,176
+2007,Royal,Sarkozy,2006-11-08,51.0,CSA,179
+2007,Royal,Sarkozy,2006-10-18,52.0,CSA,200
+2007,Royal,Sarkozy,2006-10-13,47.0,Ifop,205
+2007,Royal,Sarkozy,2006-10-13,51.0,TNS Sofres[permanent,205
+2007,Royal,Sarkozy,2006-10-07,50.0,Ipsos Archived 15 De,211
+2007,Royal,Sarkozy,2006-09-14,52.0,CSA,234
+2007,Royal,Sarkozy,2006-09-09,48.0,Ipsos Archived 15 De,239
+2007,Royal,Sarkozy,2006-08-19,49.0,Ipsos Archived 15 De,260
+2007,Royal,Sarkozy,2006-07-08,49.0,Ipsos Archived 19 Au,302
+2007,Royal,Sarkozy,2006-06-30,51.0,Ifop,310
+2007,Royal,Sarkozy,2006-06-10,49.0,Ipsos Archived 19 Au,330
+2007,Royal,Sarkozy,2006-06-07,51.0,CSA,333
+2007,Royal,Sarkozy,2006-05-17,53.0,CSA,354
+2007,Royal,Sarkozy,2006-05-13,51.0,Ipsos Archived 19 Au,358
+2007,Royal,Sarkozy,2006-04-21,49.0,Ifop,380
+2007,Royal,Sarkozy,2006-04-19,53.0,CSA,382
+2007,Royal,Sarkozy,2006-04-18,51.0,TNS Sofres[permanent,383
+2007,Royal,Sarkozy,2006-04-08,51.0,Ipsos Archived 15 De,393
+2007,Royal,Sarkozy,2006-03-29,52.0,CSA,403
+2007,Royal,Sarkozy,2006-03-11,50.0,Ipsos Archived 15 De,421
+2007,Royal,Sarkozy,2006-02-11,49.0,Ipsos Archived 30 Se,449
+2007,Royal,Sarkozy,2006-01-28,49.0,BVA[permanent dead l,463
+2007,Royal,Sarkozy,2006-01-26,51.0,CSA,465
+2007,Royal,Sarkozy,2005-10-01,47.0,BVA[permanent dead l,582
+2007,Bayrou,Sarkozy,2007-04-20,52.5,Ipsos,16
+2007,Bayrou,Sarkozy,2007-04-19,52.0,Ipsos,17
+2007,Bayrou,Sarkozy,2007-04-19,53.0,TNS Sofres[permanent,17
+2007,Bayrou,Sarkozy,2007-04-19,55.0,Ifop-Fiducial,17
+2007,Bayrou,Sarkozy,2007-04-18,52.0,Ipsos,18
+2007,Bayrou,Sarkozy,2007-04-17,53.0,Ipsos,19
+2007,Bayrou,Sarkozy,2007-04-16,54.0,Ipsos,20
+2007,Bayrou,Sarkozy,2007-04-14,53.5,Ipsos Archived 15 De,22
+2007,Bayrou,Sarkozy,2007-04-13,53.0,Ipsos,23
+2007,Bayrou,Sarkozy,2007-04-12,53.0,Ipsos,24
+2007,Bayrou,Sarkozy,2007-04-11,53.5,Ipsos,25
+2007,Bayrou,Sarkozy,2007-04-10,53.5,Ipsos,26
+2007,Bayrou,Sarkozy,2007-04-09,53.5,Ipsos,27
+2007,Bayrou,Sarkozy,2007-04-07,53.0,Ipsos,29
+2007,Bayrou,Sarkozy,2007-04-06,52.0,Ipsos,30
+2007,Bayrou,Sarkozy,2007-04-05,52.0,TNS Sofres[permanent,31
+2007,Bayrou,Sarkozy,2007-04-05,51.5,Ipsos,31
+2007,Bayrou,Sarkozy,2007-04-04,51.0,Ipsos,32
+2007,Bayrou,Sarkozy,2007-04-03,51.0,Ipsos,33
+2007,Bayrou,Sarkozy,2007-04-02,51.0,Ipsos,34
+2007,Bayrou,Sarkozy,2007-03-31,52.0,Ipsos,36
+2007,Bayrou,Sarkozy,2007-03-30,51.5,Ipsos,37
+2007,Bayrou,Sarkozy,2007-03-29,51.0,Ipsos Archived 15 De,38
+2007,Bayrou,Sarkozy,2007-03-28,54.0,Ifop-Fiducial,39
+2007,Bayrou,Sarkozy,2007-03-27,52.0,Ipsos Archived 30 Se,40
+2007,Bayrou,Sarkozy,2007-03-26,52.5,Ipsos Archived 19 Au,41
+2007,Bayrou,Sarkozy,2007-03-24,60.0,LH2,43
+2007,Bayrou,Sarkozy,2007-03-24,53.0,Ipsos Archived 19 Au,43
+2007,Bayrou,Sarkozy,2007-03-23,53.0,Ipsos Archived 15 De,44
+2007,Bayrou,Sarkozy,2007-03-22,52.0,Ipsos Archived 15 De,45
+2007,Bayrou,Sarkozy,2007-03-21,53.0,Ipsos Archived 18 Ju,46
+2007,Bayrou,Sarkozy,2007-03-20,54.0,Ipsos Archived 15 De,47
+2007,Bayrou,Sarkozy,2007-03-19,54.0,Ifop,48
+2007,Bayrou,Sarkozy,2007-03-19,55.0,Ipsos Archived 18 Ju,48
+2007,Bayrou,Sarkozy,2007-03-17,57.0,LH2,50
+2007,Bayrou,Sarkozy,2007-03-15,54.0,TNS Sofres[permanent,52
+2007,Bayrou,Sarkozy,2007-03-13,55.0,BVA[permanent dead l,54
+2007,Bayrou,Sarkozy,2007-03-10,55.0,LH2,57
+2007,Bayrou,Sarkozy,2007-03-06,55.0,BVA[permanent dead l,61
+2007,Bayrou,Sarkozy,2007-02-27,54.0,BVA[permanent dead l,68
+2007,Bayrou,Sarkozy,2007-02-20,54.0,BVA[permanent dead l,75
+2007,Bayrou,Sarkozy,2007-02-15,52.0,Ifop-Fiducial,80
+2007,Bayrou,Sarkozy,2007-02-10,47.0,Ipsos Archived 15 De,85
+2007,Bayrou,Sarkozy,2007-02-08,49.0,BVA[permanent dead l,87
+2007,Bayrou,Sarkozy,2007-01-20,49.0,Ifop-Fiducial,106
+2007,Bayrou,Sarkozy,2007-01-18,44.0,TNS Sofres[permanent,108
+2007,Bayrou,Sarkozy,2006-12-15,45.0,Ifop-Fiducial,142
+2007,Royal,Bayrou,2007-04-19,42.0,Ifop-Fiducial,17
+2007,Royal,Bayrou,2007-03-28,43.0,Ifop-Fiducial,39
+2007,Royal,Bayrou,2007-03-15,40.0,TNS Sofres[permanent,52
+2007,Royal,Bayrou,2007-02-27,45.0,BVA[permanent dead l,68
+2007,Royal,Bayrou,2007-02-20,48.0,BVA[permanent dead l,75
+2007,Royal,Bayrou,2007-02-15,46.0,Ifop-Fiducial,80
+2007,Royal,Bayrou,2007-02-08,48.0,BVA[permanent dead l,87
+2007,Royal,Bayrou,2007-01-20,50.0,Ifop-Fiducial,106
+2007,Royal,Bayrou,2007-01-18,57.0,TNS Sofres[permanent,108
+2007,Royal,Bayrou,2006-12-15,57.0,Ifop-Fiducial,142
+2007,Sarkozy,Le Pen,2007-02-15,86.0,Ifop-Fiducial,80
+2007,Sarkozy,Le Pen,2007-01-20,84.0,Ifop-Fiducial,106
+2007,Sarkozy,Le Pen,2007-01-18,85.0,TNS Sofres[permanent,108
+2007,Sarkozy,Le Pen,2006-12-15,85.0,Ifop-Fiducial,142
+2007,Royal,Le Pen,2007-02-15,73.0,Ifop-Fiducial,80
+2007,Royal,Le Pen,2007-01-20,78.0,Ifop-Fiducial,106
+2007,Royal,Le Pen,2007-01-18,78.0,TNS Sofres[permanent,108
+2007,Royal,Le Pen,2006-12-15,78.0,Ifop-Fiducial,142
+2007,Royal,Chirac,2007-02-15,54.0,Ifop-Fiducial,80
+2007,Royal,Chirac,2007-01-20,61.0,Ifop-Fiducial,106
+2007,Royal,Chirac,2006-12-15,61.0,Ifop-Fiducial,142
+2007,Royal,Chirac,2006-11-18,59.0,Ifop,169
+2007,Strauss-Kahn,Sarkozy,2006-11-08,46.0,CSA,179
+2007,Strauss-Kahn,Sarkozy,2006-10-13,43.0,Ifop,205
+2007,Strauss-Kahn,Sarkozy,2006-04-21,41.0,Ifop,380
+2007,Strauss-Kahn,Sarkozy,2005-06-29,38.0,CSA,676
+2007,Strauss-Kahn,Sarkozy,2005-10-01,43.0,BVA[permanent dead l,582
+2007,Strauss-Kahn,Sarkozy,2004-05-26,48.0,BVA[permanent dead l,1075
+2007,Fabius,Sarkozy,2006-11-08,42.0,CSA,179
+2007,Fabius,Sarkozy,2006-10-13,39.0,Ifop,205
+2007,Fabius,Sarkozy,2006-04-21,39.0,Ifop,380
+2007,Fabius,Sarkozy,2005-06-29,40.0,CSA,676
+2007,Fabius,Sarkozy,2005-10-01,42.0,BVA[permanent dead l,582
+2007,Fabius,Sarkozy,2005-06-29,43.0,BVA[permanent dead l,676
+2007,Fabius,Sarkozy,2004-05-26,44.0,BVA[permanent dead l,1075
+2007,Royal,Villepin,2006-10-13,60.0,TNS Sofres[permanent,205
+2007,Royal,Villepin,2006-10-07,60.0,Ipsos Archived 15 De,211
+2007,Royal,Villepin,2006-09-09,59.0,Ipsos Archived 15 De,239
+2007,Royal,Villepin,2006-08-19,61.0,Ipsos Archived 15 De,260
+2007,Royal,Villepin,2006-07-08,61.0,Ipsos Archived 19 Au,302
+2007,Royal,Villepin,2006-06-10,63.0,Ipsos Archived 19 Au,330
+2007,Royal,Villepin,2006-05-13,62.0,Ipsos Archived 19 Au,358
+2007,Royal,Villepin,2006-04-08,57.0,Ipsos Archived 15 De,393
+2007,Royal,Villepin,2006-03-11,53.0,Ipsos Archived 15 De,421
+2007,Royal,Villepin,2006-02-11,52.0,Ipsos Archived 30 Se,449
+2007,Royal,Villepin,2006-01-28,48.0,BVA[permanent dead l,463
+2007,Royal,Villepin,2005-10-01,49.0,BVA[permanent dead l,582
+2007,Jospin,Sarkozy,2006-06-30,43.0,Ifop,310
+2007,Jospin,Sarkozy,2006-04-21,44.0,Ifop,380
+2007,Jospin,Sarkozy,2006-01-28,46.0,BVA[permanent dead l,463
+2007,Jospin,Sarkozy,2005-06-29,46.0,CSA,676
+2007,Jospin,Sarkozy,2005-06-29,47.0,BVA[permanent dead l,676
+2007,Jospin,Sarkozy,2005-02-13,47.0,BVA[permanent dead l,812
+2007,Jospin,Sarkozy,2004-06-03,49.0,BVA[permanent dead l,1067
+2007,Hollande,Sarkozy,2006-04-21,42.0,Ifop,380
+2007,Hollande,Sarkozy,2005-06-29,41.0,CSA,676
+2007,Hollande,Sarkozy,2005-02-13,46.0,BVA[permanent dead l,812
+2007,Hollande,Sarkozy,2004-06-03,44.0,BVA[permanent dead l,1067
+2012,Hollande,Sarkozy,2012-05-04,52.0,Ifop-Fiducial Archiv,2
+2012,Hollande,Sarkozy,2012-05-04,52.0,Ifop-Fiducial,2
+2012,Hollande,Sarkozy,2012-05-03,52.5,BVA Archived 24 Febr,3
+2012,Hollande,Sarkozy,2012-05-03,53.0,CSA,3
+2012,Hollande,Sarkozy,2012-05-03,52.5,Ipsos,3
+2012,Hollande,Sarkozy,2012-05-03,53.5,TNS Sofres Archived ,3
+2012,Hollande,Sarkozy,2012-05-03,53.0,Harris Interactive,3
+2012,Hollande,Sarkozy,2012-05-03,52.5,OpinionWay,3
+2012,Hollande,Sarkozy,2012-05-03,53.0,Ifop-Fiducial,3
+2012,Hollande,Sarkozy,2012-05-02,53.0,Ifop-Fiducial,4
+2012,Hollande,Sarkozy,2012-05-02,53.0,LH2,4
+2012,Hollande,Sarkozy,2012-05-01,53.5,BVA Archived 23 Febr,5
+2012,Hollande,Sarkozy,2012-05-01,53.5,Ifop-Fiducial,5
+2012,Hollande,Sarkozy,2012-04-30,54.0,Ifop-Fiducial,6
+2012,Hollande,Sarkozy,2012-04-29,54.0,Ifop-Fiducial*,7
+2012,Hollande,Sarkozy,2012-04-28,53.0,Ipsos,8
+2012,Hollande,Sarkozy,2012-04-28,54.0,LH2,8
+2012,Hollande,Sarkozy,2012-04-27,55.0,Ifop-Fiducial,9
+2012,Hollande,Sarkozy,2012-04-26,55.0,Harris Interactive,10
+2012,Hollande,Sarkozy,2012-04-26,54.5,Ifop-Fiducial,10
+2012,Hollande,Sarkozy,2012-04-25,54.5,BVA Archived 23 Febr,11
+2012,Hollande,Sarkozy,2012-04-25,54.0,CSA,11
+2012,Hollande,Sarkozy,2012-04-25,55.0,TNS Sofres Archived ,11
+2012,Hollande,Sarkozy,2012-04-25,55.0,Ifop-Fiducial,11
+2012,Hollande,Sarkozy,2012-04-24,54.0,OpinionWay Archived ,12
+2012,Hollande,Sarkozy,2012-04-24,55.0,Ifop-Fiducial,12
+2012,Hollande,Sarkozy,2012-04-23,55.0,Ifop-Fiducial,13
+2012,Hollande,Sarkozy,2012-04-22,53.0,BVA Archived 23 Febr,14
+2012,Hollande,Sarkozy,2012-04-22,56.0,CSA,14
+2012,Hollande,Sarkozy,2012-04-22,54.0,Harris Interactive,14
+2012,Hollande,Sarkozy,2012-04-22,54.5,Ifop-Fiducial*,14
+2012,Hollande,Sarkozy,2012-04-22,54.0,Ipsos,14
+2012,Hollande,Sarkozy,2012-04-22,54.0,OpinionWay,14
+2012,Hollande,Sarkozy,2012-04-20,54.5,Ifop-Fiducial*,16
+2012,Hollande,Sarkozy,2012-04-20,54.0,Ifop-Fiducial,16
+2012,Hollande,Sarkozy,2012-04-19,57.0,BVA Archived 24 Febr,17
+2012,Hollande,Sarkozy,2012-04-19,57.0,CSA,17
+2012,Hollande,Sarkozy,2012-04-19,54.0,Harris Interactive,17
+2012,Hollande,Sarkozy,2012-04-19,56.0,Ipsos,17
+2012,Hollande,Sarkozy,2012-04-19,55.0,TNS Sofres Archived ,17
+2012,Hollande,Sarkozy,2012-04-19,53.5,Ifop-Fiducial,17
+2012,Hollande,Sarkozy,2012-04-18,56.0,LH2,18
+2012,Hollande,Sarkozy,2012-04-18,54.0,Ifop-Fiducial,18
+2012,Hollande,Sarkozy,2012-04-17,56.0,BVA Archived 24 Febr,19
+2012,Hollande,Sarkozy,2012-04-17,58.0,CSA,19
+2012,Hollande,Sarkozy,2012-04-17,55.0,OpinionWay,19
+2012,Hollande,Sarkozy,2012-04-17,54.5,Ifop-Fiducial,19
+2012,Hollande,Sarkozy,2012-04-16,53.0,Harris Interactive,20
+2012,Hollande,Sarkozy,2012-04-15,55.5,Ifop-Fiducial*,21
+2012,Hollande,Sarkozy,2012-04-15,55.0,Ifop-Fiducial,21
+2012,Hollande,Sarkozy,2012-04-14,56.0,Ipsos,22
+2012,Hollande,Sarkozy,2012-04-13,54.5,Ifop-Fiducial,23
+2012,Hollande,Sarkozy,2012-04-12,56.0,BVA Archived 24 Febr,24
+2012,Hollande,Sarkozy,2012-04-12,56.0,TNS Sofres Archived ,24
+2012,Hollande,Sarkozy,2012-04-12,54.0,Ifop-Fiducial,24
+2012,Hollande,Sarkozy,2012-04-11,57.0,CSA,25
+2012,Hollande,Sarkozy,2012-04-11,55.0,LH2,25
+2012,Hollande,Sarkozy,2012-04-11,54.0,OpinionWay,25
+2012,Hollande,Sarkozy,2012-04-11,54.0,Ifop-Fiducial,25
+2012,Hollande,Sarkozy,2012-04-10,54.0,Ifop-Fiducial,26
+2012,Hollande,Sarkozy,2012-04-07,55.0,Ipsos,29
+2012,Hollande,Sarkozy,2012-04-07,53.0,Ifop-Fiducial*,29
+2012,Hollande,Sarkozy,2012-04-07,53.5,Ifop-Fiducial,29
+2012,Hollande,Sarkozy,2012-04-06,53.0,Harris Interactive,30
+2012,Hollande,Sarkozy,2012-04-06,53.0,Ifop-Fiducial,30
+2012,Hollande,Sarkozy,2012-04-05,53.0,Ifop-Fiducial,31
+2012,Hollande,Sarkozy,2012-04-04,53.0,OpinionWay,32
+2012,Hollande,Sarkozy,2012-04-04,53.5,Ifop-Fiducial,32
+2012,Hollande,Sarkozy,2012-04-03,54.0,CSA,33
+2012,Hollande,Sarkozy,2012-04-03,53.5,Ifop-Fiducial,33
+2012,Hollande,Sarkozy,2012-04-02,53.0,Harris Interactive,34
+2012,Hollande,Sarkozy,2012-04-02,54.0,Ifop-Fiducial,34
+2012,Hollande,Sarkozy,2012-03-31,55.0,Ipsos,36
+2012,Hollande,Sarkozy,2012-03-31,54.0,LH2,36
+2012,Hollande,Sarkozy,2012-03-31,56.0,BVA Archived 23 Febr,36
+2012,Hollande,Sarkozy,2012-03-30,54.0,Ifop-Fiducial,37
+2012,Hollande,Sarkozy,2012-03-29,54.0,Ifop-Fiducial,38
+2012,Hollande,Sarkozy,2012-03-28,54.0,Ifop-Fiducial,39
+2012,Hollande,Sarkozy,2012-03-27,53.0,CSA,40
+2012,Hollande,Sarkozy,2012-03-27,54.0,OpinionWay,40
+2012,Hollande,Sarkozy,2012-03-27,55.0,TNS Sofres Archived ,40
+2012,Hollande,Sarkozy,2012-03-27,54.0,Ifop-Fiducial,40
+2012,Hollande,Sarkozy,2012-03-26,54.0,Harris Interactive,41
+2012,Hollande,Sarkozy,2012-03-25,54.0,Ifop-Fiducial*,42
+2012,Hollande,Sarkozy,2012-03-25,53.5,Ifop-Fiducial,42
+2012,Hollande,Sarkozy,2012-03-24,54.0,Ipsos,43
+2012,Hollande,Sarkozy,2012-03-23,54.0,Ifop-Fiducial,44
+2012,Hollande,Sarkozy,2012-03-22,54.0,BVA Archived 24 Febr,45
+2012,Hollande,Sarkozy,2012-03-22,55.0,Ifop-Fiducial,45
+2012,Hollande,Sarkozy,2012-03-21,55.0,Ifop-Fiducial,46
+2012,Hollande,Sarkozy,2012-03-20,54.0,CSA,47
+2012,Hollande,Sarkozy,2012-03-20,54.5,Ifop-Fiducial,47
+2012,Hollande,Sarkozy,2012-03-19,56.0,Harris Interactive,48
+2012,Hollande,Sarkozy,2012-03-19,54.0,Ifop-Fiducial,48
+2012,Hollande,Sarkozy,2012-03-17,54.0,Ifop,50
+2012,Hollande,Sarkozy,2012-03-17,56.0,Ipsos,50
+2012,Hollande,Sarkozy,2012-03-17,55.0,LH2,50
+2012,Hollande,Sarkozy,2012-03-16,54.0,Ifop-Fiducial,51
+2012,Hollande,Sarkozy,2012-03-15,55.0,OpinionWay,52
+2012,Hollande,Sarkozy,2012-03-15,53.5,Ifop-Fiducial,52
+2012,Hollande,Sarkozy,2012-03-14,54.0,Ifop-Fiducial,53
+2012,Hollande,Sarkozy,2012-03-13,54.0,CSA,54
+2012,Hollande,Sarkozy,2012-03-13,54.0,Ifop-Fiducial,54
+2012,Hollande,Sarkozy,2012-03-12,58.0,TNS Sofres Archived ,55
+2012,Hollande,Sarkozy,2012-03-12,54.5,Ifop-Fiducial*,55
+2012,Hollande,Sarkozy,2012-03-12,55.0,Ifop-Fiducial,55
+2012,Hollande,Sarkozy,2012-03-09,55.0,Ifop-Fiducial,58
+2012,Hollande,Sarkozy,2012-03-08,55.0,Ifop-Fiducial,59
+2012,Hollande,Sarkozy,2012-03-07,56.0,OpinionWay,60
+2012,Hollande,Sarkozy,2012-03-07,55.5,Ifop-Fiducial,60
+2012,Hollande,Sarkozy,2012-03-06,56.0,Ifop-Fiducial,61
+2012,Hollande,Sarkozy,2012-03-05,56.0,CSA,62
+2012,Hollande,Sarkozy,2012-03-05,56.0,Harris Interactive,62
+2012,Hollande,Sarkozy,2012-03-05,56.5,Ifop-Fiducial,62
+2012,Hollande,Sarkozy,2012-03-03,59.0,BVA Archived 23 Febr,64
+2012,Hollande,Sarkozy,2012-03-03,58.0,Ipsos,64
+2012,Hollande,Sarkozy,2012-03-03,58.0,LH2,64
+2012,Hollande,Sarkozy,2012-03-02,57.0,Ifop-Fiducial,65
+2012,Hollande,Sarkozy,2012-03-01,56.5,Ifop-Fiducial,66
+2012,Hollande,Sarkozy,2012-02-29,55.5,Ifop-Fiducial,67
+2012,Hollande,Sarkozy,2012-02-28,55.0,Ifop-Fiducial,68
+2012,Hollande,Sarkozy,2012-02-27,57.0,TNS Sofres Archived ,69
+2012,Hollande,Sarkozy,2012-02-26,56.5,Ifop-Fiducial*,70
+2012,Hollande,Sarkozy,2012-02-26,55.5,Ifop-Fiducial,70
+2012,Hollande,Sarkozy,2012-02-25,58.0,Ipsos,71
+2012,Hollande,Sarkozy,2012-02-24,56.0,Ifop-Fiducial,72
+2012,Hollande,Sarkozy,2012-02-23,56.0,Ifop-Fiducial,73
+2012,Hollande,Sarkozy,2012-02-22,56.0,Ifop-Fiducial,74
+2012,Hollande,Sarkozy,2012-02-21,56.0,Ifop-Fiducial,75
+2012,Hollande,Sarkozy,2012-02-20,56.0,CSA,76
+2012,Hollande,Sarkozy,2012-02-20,56.0,Ifop-Fiducial,76
+2012,Hollande,Sarkozy,2012-02-18,59.0,Ipsos,78
+2012,Hollande,Sarkozy,2012-02-18,55.0,LH2,78
+2012,Hollande,Sarkozy,2012-02-18,56.0,OpinionWay,78
+2012,Hollande,Sarkozy,2012-02-17,56.0,Ifop-Fiducial,79
+2012,Hollande,Sarkozy,2012-02-16,56.0,BVA Archived 24 Febr,80
+2012,Hollande,Sarkozy,2012-02-16,56.0,Ifop-Fiducial,80
+2012,Hollande,Sarkozy,2012-02-15,57.0,Ifop-Fiducial,81
+2012,Hollande,Sarkozy,2012-02-14,57.0,Ifop-Fiducial,82
+2012,Hollande,Sarkozy,2012-02-13,57.0,Harris Interactive,83
+2012,Hollande,Sarkozy,2012-02-13,57.5,Ifop-Fiducial,83
+2012,Hollande,Sarkozy,2012-02-12,57.5,Ifop-Fiducial*,84
+2012,Hollande,Sarkozy,2012-02-10,57.5,Ifop-Fiducial,86
+2012,Hollande,Sarkozy,2012-02-09,57.5,Ifop-Fiducial,87
+2012,Hollande,Sarkozy,2012-02-08,56.0,OpinionWay,88
+2012,Hollande,Sarkozy,2012-02-08,57.5,Ifop-Fiducial,88
+2012,Hollande,Sarkozy,2012-02-07,60.0,CSA,89
+2012,Hollande,Sarkozy,2012-02-07,57.0,Ifop-Fiducial,89
+2012,Hollande,Sarkozy,2012-02-06,58.0,Ifop-Fiducial,90
+2012,Hollande,Sarkozy,2012-02-04,58.0,BVA Archived 23 Febr,92
+2012,Hollande,Sarkozy,2012-02-04,59.0,Ipsos,92
+2012,Hollande,Sarkozy,2012-02-04,57.0,LH2,92
+2012,Hollande,Sarkozy,2012-02-03,57.5,Ifop-Fiducial,93
+2012,Hollande,Sarkozy,2012-02-02,57.0,Ifop-Fiducial,94
+2012,Hollande,Sarkozy,2012-02-01,57.0,Ifop-Fiducial,95
+2012,Hollande,Sarkozy,2012-01-31,57.0,BVA Archived 23 Febr,96
+2012,Hollande,Sarkozy,2012-01-31,58.0,Ifop-Fiducial,96
+2012,Hollande,Sarkozy,2012-01-30,58.0,TNS Sofres Archived ,97
+2012,Hollande,Sarkozy,2012-01-30,58.0,Ifop-Fiducial*,97
+2012,Hollande,Sarkozy,2012-01-30,57.5,Ifop-Fiducial,97
+2012,Hollande,Sarkozy,2012-01-27,57.0,Ifop-Fiducial,100
+2012,Hollande,Sarkozy,2012-01-26,56.0,Ifop-Fiducial,101
+2012,Hollande,Sarkozy,2012-01-25,56.0,OpinionWay,102
+2012,Hollande,Sarkozy,2012-01-25,57.0,Ifop-Fiducial,102
+2012,Hollande,Sarkozy,2012-01-24,60.0,CSA,103
+2012,Hollande,Sarkozy,2012-01-24,57.0,Ifop-Fiducial,103
+2012,Hollande,Sarkozy,2012-01-23,56.5,Ifop-Fiducial,104
+2012,Hollande,Sarkozy,2012-01-22,55.0,Harris Interactive,105
+2012,Hollande,Sarkozy,2012-01-20,57.0,Ifop-Fiducial,107
+2012,Hollande,Sarkozy,2012-01-19,57.0,BVA Archived 23 Febr,108
+2012,Hollande,Sarkozy,2012-01-19,57.0,Ifop-Fiducial,108
+2012,Hollande,Sarkozy,2012-01-18,56.5,Ifop-Fiducial,109
+2012,Hollande,Sarkozy,2012-01-17,56.0,Ifop-Fiducial,110
+2012,Hollande,Sarkozy,2012-01-16,56.0,Ifop-Fiducial,111
+2012,Hollande,Sarkozy,2012-01-14,59.0,Ipsos,113
+2012,Hollande,Sarkozy,2012-01-14,57.0,LH2,113
+2012,Hollande,Sarkozy,2012-01-13,57.0,Ifop-Fiducial*,114
+2012,Hollande,Sarkozy,2012-01-13,56.5,Ifop-Fiducial,114
+2012,Hollande,Sarkozy,2012-01-12,57.0,Ifop-Fiducial,115
+2012,Hollande,Sarkozy,2012-01-11,55.0,OpinionWay,116
+2012,Hollande,Sarkozy,2012-01-10,57.0,CSA,117
+2012,Hollande,Sarkozy,2012-01-09,59.0,TNS Sofres Archived ,118
+2012,Hollande,Sarkozy,2012-01-07,57.0,BVA Archived 24 Febr,120
+2012,Hollande,Sarkozy,2012-01-06,54.0,Ifop,121
+2012,Hollande,Sarkozy,2011-12-19,57.0,OpinionWay,139
+2012,Hollande,Sarkozy,2011-12-15,57.0,Harris Interactive,143
+2012,Hollande,Sarkozy,2011-12-15,56.0,Ifop,143
+2012,Hollande,Sarkozy,2011-12-15,57.0,OpinionWay,143
+2012,Hollande,Sarkozy,2011-12-13,58.0,CSA,145
+2012,Hollande,Sarkozy,2011-12-10,57.0,LH2,148
+2012,Hollande,Sarkozy,2011-12-03,59.0,BVA Archived 24 Febr,155
+2012,Hollande,Sarkozy,2011-12-03,60.0,Ipsos,155
+2012,Hollande,Sarkozy,2011-11-30,56.0,Ifop,158
+2012,Hollande,Sarkozy,2011-11-26,60.0,TNS Sofres Archived ,162
+2012,Hollande,Sarkozy,2011-11-24,58.0,OpinionWay,164
+2012,Hollande,Sarkozy,2011-11-19,58.0,BVA Archived 24 Febr,169
+2012,Hollande,Sarkozy,2011-11-19,58.0,LH2,169
+2012,Hollande,Sarkozy,2011-11-15,59.0,CSA,173
+2012,Hollande,Sarkozy,2011-11-05,61.0,BVA Archived 24 Febr,183
+2012,Hollande,Sarkozy,2011-11-04,57.0,Ifop,184
+2012,Hollande,Sarkozy,2011-10-29,62.0,Ipsos,190
+2012,Hollande,Sarkozy,2011-10-22,60.0,LH2,197
+2012,Hollande,Sarkozy,2011-10-20,60.0,Ifop,199
+2012,Hollande,Sarkozy,2011-10-18,64.0,BVA Archived 24 Febr,201
+2012,Hollande,Sarkozy,2011-10-17,62.0,CSA,202
+2012,Hollande,Sarkozy,2011-10-01,60.0,LH2,218
+2012,Hollande,Sarkozy,2011-09-03,57.0,LH2,246
+2012,Hollande,Sarkozy,2011-09-02,59.0,Ifop,247
+2012,Hollande,Sarkozy,2011-07-21,57.0,Ifop,290
+2012,Hollande,Sarkozy,2011-07-09,58.0,BVA Archived 23 Febr,302
+2012,Hollande,Sarkozy,2011-07-09,60.0,LH2,302
+2012,Hollande,Sarkozy,2011-06-05,60.0,Harris Interactive,336
+2012,Hollande,Sarkozy,2011-05-21,62.0,BVA Archived 23 Febr,351
+2012,Hollande,Sarkozy,2011-05-21,58.0,TNS Sofres Archived ,351
+2012,Hollande,Sarkozy,2011-05-07,60.0,LH2,365
+2012,Hollande,Sarkozy,2011-04-21,56.0,Ifop,381
+2012,Hollande,Sarkozy,2011-02-19,56.0,TNS Sofres Archived ,442
+2012,Hollande,Sarkozy,2011-02-15,54.0,CSA,446
+2012,Hollande,Sarkozy,2011-01-18,55.0,CSA,474
+2012,Hollande,Sarkozy,2010-11-20,55.0,TNS Sofres Archived ,533
+2012,Hollande,Sarkozy,2010-11-19,53.0,Ifop,534
+2012,Hollande,Sarkozy,2010-08-21,50.0,TNS Sofres Archived ,624
+2012,Hollande,Sarkozy,2009-11-05,43.0,CSA,913
+2012,Aubry,Sarkozy,2011-10-01,57.0,LH2,218
+2012,Aubry,Sarkozy,2011-09-03,54.0,LH2,246
+2012,Aubry,Sarkozy,2011-09-02,54.0,Ifop,247
+2012,Aubry,Sarkozy,2011-07-21,53.0,Ifop,290
+2012,Aubry,Sarkozy,2011-07-09,58.0,BVA Archived 23 Febr,302
+2012,Aubry,Sarkozy,2011-07-09,58.0,LH2,302
+2012,Aubry,Sarkozy,2011-06-05,58.0,Harris Interactive,336
+2012,Aubry,Sarkozy,2011-05-21,59.0,BVA Archived 23 Febr,351
+2012,Aubry,Sarkozy,2011-05-21,56.0,TNS Sofres Archived ,351
+2012,Aubry,Sarkozy,2011-05-07,56.0,LH2,365
+2012,Aubry,Sarkozy,2011-04-21,55.0,Ifop,381
+2012,Aubry,Sarkozy,2011-04-07,56.0,OpinionWay,395
+2012,Aubry,Sarkozy,2011-02-19,56.0,TNS Sofres Archived ,442
+2012,Aubry,Sarkozy,2011-02-15,54.0,CSA,446
+2012,Aubry,Sarkozy,2011-01-18,56.0,CSA,474
+2012,Aubry,Sarkozy,2011-01-15,57.0,BVA Archived 24 Febr,477
+2012,Aubry,Sarkozy,2010-11-20,55.0,TNS Sofres Archived ,533
+2012,Aubry,Sarkozy,2010-11-19,52.0,Ifop,534
+2012,Aubry,Sarkozy,2010-11-10,51.0,Harris Interactive A,543
+2012,Aubry,Sarkozy,2010-08-21,53.0,TNS Sofres Archived ,624
+2012,Aubry,Sarkozy,2010-07-08,52.0,CSA,668
+2012,Aubry,Sarkozy,2010-05-20,51.0,CSA,717
+2012,Aubry,Sarkozy,2010-03-25,52.0,CSA,773
+2012,Aubry,Sarkozy,2010-02-03,48.0,CSA,823
+2012,Aubry,Sarkozy,2009-11-05,47.0,CSA,913
+2012,Royal,Sarkozy,2011-09-03,49.0,LH2,246
+2012,Royal,Sarkozy,2011-06-05,51.0,Harris Interactive,336
+2012,Royal,Sarkozy,2011-05-07,50.0,LH2,365
+2012,Royal,Sarkozy,2011-04-21,51.0,Ifop,381
+2012,Royal,Sarkozy,2011-02-19,52.0,TNS Sofres Archived ,442
+2012,Royal,Sarkozy,2011-02-15,50.0,CSA,446
+2012,Royal,Sarkozy,2011-01-18,50.0,CSA,474
+2012,Royal,Sarkozy,2010-11-20,52.0,TNS Sofres Archived ,533
+2012,Royal,Sarkozy,2010-11-19,53.0,Ifop,534
+2012,Royal,Sarkozy,2010-08-21,49.0,TNS Sofres Archived ,624
+2012,Royal,Sarkozy,2009-11-05,45.0,CSA,913
+2012,Royal,Sarkozy,2008-05-03,53.0,LH2,1464
+2012,Royal,Sarkozy,2008-05-02,50.0,OpinionWay,1465
+2012,Royal,Sarkozy,2008-02-26,51.0,CSA,1531
+2012,Royal,Sarkozy,2007-11-02,45.0,Ifop,1647
+2012,Strauss-Kahn,Sarkozy,2011-07-09,54.0,BVA Archived 23 Febr,302
+2012,Strauss-Kahn,Sarkozy,2011-05-07,65.0,LH2,365
+2012,Strauss-Kahn,Sarkozy,2011-04-21,61.0,Ifop,381
+2012,Strauss-Kahn,Sarkozy,2011-02-19,63.0,TNS Sofres Archived ,442
+2012,Strauss-Kahn,Sarkozy,2011-02-15,61.0,CSA,446
+2012,Strauss-Kahn,Sarkozy,2011-01-18,64.0,CSA,474
+2012,Strauss-Kahn,Sarkozy,2011-01-15,64.0,BVA Archived 24 Febr,477
+2012,Strauss-Kahn,Sarkozy,2010-11-20,62.0,TNS Sofres Archived ,533
+2012,Strauss-Kahn,Sarkozy,2010-11-19,59.0,Ifop,534
+2012,Strauss-Kahn,Sarkozy,2010-08-21,59.0,TNS Sofres Archived ,624
+2012,Strauss-Kahn,Sarkozy,2010-02-03,52.0,CSA,823
+2012,Strauss-Kahn,Sarkozy,2009-11-05,51.0,CSA,913
+2012,Sarkozy,Le Pen,2011-06-05,63.0,Harris Interactive,336
+2012,Sarkozy,Le Pen,2011-05-07,74.0,LH2,365
+2012,Sarkozy,Le Pen,2011-04-21,73.0,Ifop,381
+2012,Sarkozy,Le Pen,2011-04-07,63.3,OpinionWay,395
+2017,Macron,Le Pen,2017-05-05,63.0,Ipsos,2
+2017,Macron,Le Pen,2017-05-05,62.0,Harris Interactive,2
+2017,Macron,Le Pen,2017-05-05,63.0,Ifop-Fiducial Archiv,2
+2017,Macron,Le Pen,2017-05-04,62.0,Elabe,3
+2017,Macron,Le Pen,2017-05-04,61.5,Ipsos,3
+2017,Macron,Le Pen,2017-05-04,62.0,Odoxa,3
+2017,Macron,Le Pen,2017-05-04,62.0,OpinionWay,3
+2017,Macron,Le Pen,2017-05-04,61.0,Ifop-Fiducial Archiv,3
+2017,Macron,Le Pen,2017-05-03,61.0,Harris Interactive,4
+2017,Macron,Le Pen,2017-05-03,61.0,OpinionWay,4
+2017,Macron,Le Pen,2017-05-03,60.0,Ifop-Fiducial Archiv,4
+2017,Macron,Le Pen,2017-05-02,60.0,BVA Archived 16 May ,5
+2017,Macron,Le Pen,2017-05-02,60.0,OpinionWay,5
+2017,Macron,Le Pen,2017-05-02,59.0,Elabe,5
+2017,Macron,Le Pen,2017-05-02,59.5,Ifop-Fiducial Archiv,5
+2017,Macron,Le Pen,2017-05-01,59.0,Ipsos,6
+2017,Macron,Le Pen,2017-05-01,60.0,OpinionWay,6
+2017,Macron,Le Pen,2017-05-01,59.0,Ifop-Fiducial Archiv,6
+2017,Macron,Le Pen,2017-04-30,59.0,Kantar Sofres Archiv,7
+2017,Macron,Le Pen,2017-04-30,61.0,OpinionWay,7
+2017,Macron,Le Pen,2017-04-29,60.0,Ipsos,8
+2017,Macron,Le Pen,2017-04-28,59.0,BVA Archived 7 Novem,9
+2017,Macron,Le Pen,2017-04-28,60.0,Ifop-Fiducial Archiv,9
+2017,Macron,Le Pen,2017-04-27,59.0,Odoxa,10
+2017,Macron,Le Pen,2017-04-27,61.0,Harris Interactive,10
+2017,Macron,Le Pen,2017-04-27,60.0,OpinionWay,10
+2017,Macron,Le Pen,2017-04-27,60.5,Ifop-Fiducial Archiv,10
+2017,Macron,Le Pen,2017-04-26,59.0,OpinionWay,11
+2017,Macron,Le Pen,2017-04-26,60.5,Ifop-Fiducial Archiv,11
+2017,Macron,Le Pen,2017-04-25,63.0,Odoxa,12
+2017,Macron,Le Pen,2017-04-25,61.0,Ifop-Fiducial Archiv,12
+2017,Macron,Le Pen,2017-04-25,60.0,OpinionWay,12
+2017,Macron,Le Pen,2017-04-24,64.0,Elabe,13
+2017,Macron,Le Pen,2017-04-24,60.0,Ifop-Fiducial Archiv,13
+2017,Macron,Le Pen,2017-04-24,61.0,OpinionWay,13
+2017,Macron,Le Pen,2017-04-23,64.0,Harris Interactive,14
+2017,Macron,Le Pen,2017-04-23,62.0,Ipsos,14
+2017,Macron,Le Pen,2017-04-21,62.0,Odoxa,16
+2017,Macron,Le Pen,2017-04-21,60.5,Ifop-Fiducial Archiv,16
+2017,Macron,Le Pen,2017-04-20,65.0,Odoxa,17
+2017,Macron,Le Pen,2017-04-20,65.0,Elabe,17
+2017,Macron,Le Pen,2017-04-20,67.0,Harris Interactive,17
+2017,Macron,Le Pen,2017-04-20,64.0,OpinionWay,17
+2017,Macron,Le Pen,2017-04-20,61.0,Ifop-Fiducial Archiv,17
+2017,Macron,Le Pen,2017-04-19,65.0,BVA Archived 20 Apri,18
+2017,Macron,Le Pen,2017-04-19,66.0,Harris Interactive,18
+2017,Macron,Le Pen,2017-04-19,65.0,OpinionWay,18
+2017,Macron,Le Pen,2017-04-19,60.5,Ifop-Fiducial Archiv,18
+2017,Macron,Le Pen,2017-04-18,65.0,OpinionWay,19
+2017,Macron,Le Pen,2017-04-18,60.5,Ifop-Fiducial Archiv,19
+2017,Macron,Le Pen,2017-04-17,62.0,Elabe,20
+2017,Macron,Le Pen,2017-04-17,61.0,Ipsos,20
+2017,Macron,Le Pen,2017-04-17,64.0,OpinionWay,20
+2017,Macron,Le Pen,2017-04-17,61.0,Kantar Sofres Archiv,20
+2017,Macron,Le Pen,2017-04-17,60.0,Ifop-Fiducial Archiv,20
+2017,Macron,Le Pen,2017-04-16,64.0,OpinionWay,21
+2017,Macron,Le Pen,2017-04-15,71.0,Le Terrain***,22
+2017,Macron,Le Pen,2017-04-14,64.0,BVA,23
+2017,Macron,Le Pen,2017-04-14,59.0,Ifop-Fiducial Archiv,23
+2017,Macron,Le Pen,2017-04-13,63.0,Ipsos,24
+2017,Macron,Le Pen,2017-04-13,61.0,Odoxa,24
+2017,Macron,Le Pen,2017-04-13,67.0,Harris Interactive A,24
+2017,Macron,Le Pen,2017-04-13,62.0,OpinionWay,24
+2017,Macron,Le Pen,2017-04-13,58.5,Ifop-Fiducial Archiv,24
+2017,Macron,Le Pen,2017-04-12,65.0,Elabe,25
+2017,Macron,Le Pen,2017-04-12,63.0,OpinionWay,25
+2017,Macron,Le Pen,2017-04-12,58.5,Ifop-Fiducial Archiv,25
+2017,Macron,Le Pen,2017-04-11,62.0,OpinionWay,26
+2017,Macron,Le Pen,2017-04-11,58.5,Ifop-Fiducial Archiv,26
+2017,Macron,Le Pen,2017-04-10,64.0,Elabe,27
+2017,Macron,Le Pen,2017-04-10,63.0,OpinionWay,27
+2017,Macron,Le Pen,2017-04-10,58.0,Ifop-Fiducial Archiv,27
+2017,Macron,Le Pen,2017-04-09,62.0,Ipsos,28
+2017,Macron,Le Pen,2017-04-09,62.0,OpinionWay,28
+2017,Macron,Le Pen,2017-04-07,61.0,BVA Archived 27 Apri,30
+2017,Macron,Le Pen,2017-04-07,61.0,Kantar Sofres Archiv,30
+2017,Macron,Le Pen,2017-04-07,59.0,Ifop-Fiducial Archiv,30
+2017,Macron,Le Pen,2017-04-06,63.0,Harris Interactive,31
+2017,Macron,Le Pen,2017-04-06,62.0,OpinionWay,31
+2017,Macron,Le Pen,2017-04-06,60.0,Ifop-Fiducial Archiv,31
+2017,Macron,Le Pen,2017-04-05,62.0,Elabe,32
+2017,Macron,Le Pen,2017-04-05,62.0,Harris Interactive,32
+2017,Macron,Le Pen,2017-04-05,61.0,Odoxa,32
+2017,Macron,Le Pen,2017-04-04,62.0,Harris Interactive,33
+2017,Macron,Le Pen,2017-04-05,60.0,OpinionWay,32
+2017,Macron,Le Pen,2017-04-05,59.5,Ifop-Fiducial Archiv,32
+2017,Macron,Le Pen,2017-04-04,60.0,OpinionWay,33
+2017,Macron,Le Pen,2017-04-04,60.5,Ifop-Fiducial Archiv,33
+2017,Macron,Le Pen,2017-04-03,61.0,OpinionWay,34
+2017,Macron,Le Pen,2017-04-03,60.0,Ifop-Fiducial Archiv,34
+2017,Macron,Le Pen,2017-04-02,61.0,Ipsos,35
+2017,Macron,Le Pen,2017-04-02,63.0,OpinionWay,35
+2017,Macron,Le Pen,2017-03-31,60.0,Ifop-Fiducial Archiv,37
+2017,Macron,Le Pen,2017-03-30,60.0,BVA Archived 16 May ,38
+2017,Macron,Le Pen,2017-03-30,59.0,Odoxa,38
+2017,Macron,Le Pen,2017-03-30,63.0,OpinionWay,38
+2017,Macron,Le Pen,2017-03-30,60.0,Ifop-Fiducial Archiv,38
+2017,Macron,Le Pen,2017-03-29,63.0,Elabe,39
+2017,Macron,Le Pen,2017-03-29,64.0,OpinionWay,39
+2017,Macron,Le Pen,2017-03-29,60.0,Ifop-Fiducial Archiv,39
+2017,Macron,Le Pen,2017-03-28,64.0,OpinionWay,40
+2017,Macron,Le Pen,2017-03-28,60.0,Ifop-Fiducial Archiv,40
+2017,Macron,Le Pen,2017-03-27,62.0,Ipsos,41
+2017,Macron,Le Pen,2017-03-27,62.0,OpinionWay,41
+2017,Macron,Le Pen,2017-03-27,60.5,Ifop-Fiducial Archiv,41
+2017,Macron,Le Pen,2017-03-27,70.0,Le Terrain***,41
+2017,Macron,Le Pen,2017-03-26,61.0,OpinionWay,42
+2017,Macron,Le Pen,2017-03-24,62.0,BVA Archived 26 Marc,44
+2017,Macron,Le Pen,2017-03-24,61.5,Ifop-Fiducial Archiv,44
+2017,Macron,Le Pen,2017-03-23,63.0,OpinionWay,45
+2017,Macron,Le Pen,2017-03-23,61.5,Ifop-Fiducial Archiv,45
+2017,Macron,Le Pen,2017-03-22,65.0,Harris Interactive,46
+2017,Macron,Le Pen,2017-03-22,63.0,OpinionWay,46
+2017,Macron,Le Pen,2017-03-22,61.0,Ifop-Fiducial Archiv,46
+2017,Macron,Le Pen,2017-03-21,64.0,Elabe,47
+2017,Macron,Le Pen,2017-03-21,62.0,OpinionWay,47
+2017,Macron,Le Pen,2017-03-21,60.5,Ifop-Fiducial Archiv,47
+2017,Macron,Le Pen,2017-03-20,60.0,Ifop-Fiducial Archiv,48
+2017,Macron,Le Pen,2017-03-20,61.0,OpinionWay,48
+2017,Macron,Le Pen,2017-03-19,63.0,Elabe,49
+2017,Macron,Le Pen,2017-03-19,60.0,OpinionWay,49
+2017,Macron,Le Pen,2017-03-17,62.0,BVA Archived 16 May ,51
+2017,Macron,Le Pen,2017-03-17,61.0,Ifop-Fiducial Archiv,51
+2017,Macron,Le Pen,2017-03-16,64.0,Odoxa,52
+2017,Macron,Le Pen,2017-03-16,59.0,OpinionWay,52
+2017,Macron,Le Pen,2017-03-16,61.0,Ifop-Fiducial Archiv,52
+2017,Macron,Le Pen,2017-03-15,61.0,Ipsos,53
+2017,Macron,Le Pen,2017-03-15,60.0,OpinionWay,53
+2017,Macron,Le Pen,2017-03-15,61.5,Ifop-Fiducial Archiv,53
+2017,Macron,Le Pen,2017-03-14,61.0,OpinionWay,54
+2017,Macron,Le Pen,2017-03-14,60.5,Ifop-Fiducial Archiv,54
+2017,Macron,Le Pen,2017-03-13,60.0,OpinionWay,55
+2017,Macron,Le Pen,2017-03-13,59.5,Future Thinking,55
+2017,Macron,Le Pen,2017-03-13,60.5,Ifop-Fiducial Archiv,55
+2017,Macron,Le Pen,2017-03-12,62.0,OpinionWay,56
+2017,Macron,Le Pen,2017-03-10,61.0,BVA Archived 12 Apri,58
+2017,Macron,Le Pen,2017-03-10,60.5,Ifop-Fiducial Archiv,58
+2017,Macron,Le Pen,2017-03-09,65.0,OpinionWay,59
+2017,Macron,Le Pen,2017-03-09,60.5,Ifop-Fiducial Archiv,59
+2017,Macron,Le Pen,2017-03-08,65.0,Harris Interactive,60
+2017,Macron,Le Pen,2017-03-08,64.0,OpinionWay,60
+2017,Macron,Le Pen,2017-03-08,60.5,Ifop-Fiducial Archiv,60
+2017,Macron,Le Pen,2017-03-07,62.0,OpinionWay,61
+2017,Macron,Le Pen,2017-03-07,61.5,Ifop-Fiducial Archiv,61
+2017,Macron,Le Pen,2017-03-06,60.0,Elabe,62
+2017,Macron,Le Pen,2017-03-06,60.0,OpinionWay,62
+2017,Macron,Le Pen,2017-03-06,61.0,Ifop-Fiducial Archiv,62
+2017,Macron,Le Pen,2017-03-05,60.0,OpinionWay,63
+2017,Macron,Le Pen,2017-03-05,62.0,Ipsos,63
+2017,Macron,Le Pen,2017-03-04,61.0,Ifop-Fiducial*,64
+2017,Macron,Le Pen,2017-03-03,61.0,Ifop-Fiducial Archiv,65
+2017,Macron,Le Pen,2017-03-02,62.0,BVA Archived 5 March,66
+2017,Macron,Le Pen,2017-03-02,62.0,Elabe,66
+2017,Macron,Le Pen,2017-03-02,62.0,OpinionWay,66
+2017,Macron,Le Pen,2017-03-02,61.0,Ifop-Fiducial Archiv,66
+2017,Macron,Le Pen,2017-03-01,63.0,OpinionWay,67
+2017,Macron,Le Pen,2017-03-01,62.0,Ifop-Fiducial Archiv,67
+2017,Macron,Le Pen,2017-02-28,63.0,OpinionWay,68
+2017,Macron,Le Pen,2017-02-28,62.0,Ifop-Fiducial Archiv,68
+2017,Macron,Le Pen,2017-02-27,61.0,OpinionWay,69
+2017,Macron,Le Pen,2017-02-27,62.0,Ifop-Fiducial Archiv,69
+2017,Macron,Le Pen,2017-02-26,62.0,OpinionWay,70
+2017,Macron,Le Pen,2017-02-24,58.0,Kantar Sofres Archiv,72
+2017,Macron,Le Pen,2017-02-24,61.5,Ifop-Fiducial Archiv,72
+2017,Macron,Le Pen,2017-02-23,61.0,Odoxa,73
+2017,Macron,Le Pen,2017-02-23,61.0,OpinionWay,73
+2017,Macron,Le Pen,2017-02-23,61.0,Ifop-Fiducial Archiv,73
+2017,Macron,Le Pen,2017-02-22,60.0,Harris Interactive,74
+2017,Macron,Le Pen,2017-02-22,60.0,OpinionWay,74
+2017,Macron,Le Pen,2017-02-22,60.0,Ifop-Fiducial Archiv,74
+2017,Macron,Le Pen,2017-02-21,59.0,OpinionWay,75
+2017,Macron,Le Pen,2017-02-21,61.0,Ifop-Fiducial Archiv,75
+2017,Macron,Le Pen,2017-02-20,61.0,BVA Archived 12 Marc,76
+2017,Macron,Le Pen,2017-02-20,59.0,Elabe,76
+2017,Macron,Le Pen,2017-02-20,58.0,OpinionWay,76
+2017,Macron,Le Pen,2017-02-20,61.5,Ifop-Fiducial Archiv,76
+2017,Macron,Le Pen,2017-02-19,58.0,OpinionWay,77
+2017,Macron,Le Pen,2017-02-17,62.0,Ifop-Fiducial Archiv,79
+2017,Macron,Le Pen,2017-02-16,60.0,OpinionWay,80
+2017,Macron,Le Pen,2017-02-16,62.5,Ifop-Fiducial Archiv,80
+2017,Macron,Le Pen,2017-02-15,62.0,OpinionWay,81
+2017,Macron,Le Pen,2017-02-15,62.0,Ifop-Fiducial Archiv,81
+2017,Macron,Le Pen,2017-02-14,62.0,OpinionWay,82
+2017,Macron,Le Pen,2017-02-14,62.5,Ifop-Fiducial Archiv,82
+2017,Macron,Le Pen,2017-02-13,64.0,OpinionWay,83
+2017,Macron,Le Pen,2017-02-13,62.0,Ifop-Fiducial Archiv,83
+2017,Macron,Le Pen,2017-02-12,63.0,OpinionWay,84
+2017,Macron,Le Pen,2017-02-10,62.5,Ifop-Fiducial Archiv,86
+2017,Macron,Le Pen,2017-02-09,65.0,OpinionWay,87
+2017,Macron,Le Pen,2017-02-09,63.0,Ifop-Fiducial Archiv,87
+2017,Macron,Le Pen,2017-02-08,63.0,Elabe,88
+2017,Macron,Le Pen,2017-02-08,65.0,OpinionWay,88
+2017,Macron,Le Pen,2017-02-08,64.0,Ifop-Fiducial Archiv,88
+2017,Macron,Le Pen,2017-02-07,66.0,OpinionWay,89
+2017,Macron,Le Pen,2017-02-07,64.0,Ifop-Fiducial Archiv,89
+2017,Macron,Le Pen,2017-02-06,64.0,Elabe,90
+2017,Macron,Le Pen,2017-02-06,66.0,OpinionWay,90
+2017,Macron,Le Pen,2017-02-06,63.0,Ifop-Fiducial Archiv,90
+2017,Macron,Le Pen,2017-02-05,65.0,OpinionWay,91
+2017,Macron,Le Pen,2017-02-03,63.0,Ifop-Fiducial Archiv,93
+2017,Macron,Le Pen,2017-02-02,66.0,BVA Archived 4 Febru,94
+2017,Macron,Le Pen,2017-02-02,63.0,Ifop-Fiducial Archiv,94
+2017,Macron,Le Pen,2017-02-01,63.0,Ifop-Fiducial Archiv,95
+2017,Macron,Le Pen,2017-01-31,65.0,Elabe,96
+2017,Macron,Le Pen,2017-01-27,65.0,Kantar Sofres Archiv,100
+2017,Macron,Le Pen,2017-01-20,64.0,Ipsos,107
+2017,Macron,Le Pen,2017-01-06,65.0,Ifop-Fiducial,121
+2017,Macron,Le Pen,2016-11-30,62.0,Ifop-Fiducial,158
+2017,Macron,Le Pen,2016-04-15,61.0,Odoxa*,387
+2017,Macron,Le Pen,2016-01-15,65.0,Odoxa*,478
+2017,Fillon,Le Pen,2017-04-21,57.0,Odoxa,16
+2017,Fillon,Le Pen,2017-04-20,56.0,Odoxa,17
+2017,Fillon,Le Pen,2017-04-20,59.0,Elabe,17
+2017,Fillon,Le Pen,2017-04-20,59.0,Harris Interactive,17
+2017,Fillon,Le Pen,2017-04-20,59.0,OpinionWay,17
+2017,Fillon,Le Pen,2017-04-19,57.0,BVA Archived 20 Apri,18
+2017,Fillon,Le Pen,2017-04-19,58.0,Harris Interactive,18
+2017,Fillon,Le Pen,2017-04-19,57.0,OpinionWay,18
+2017,Fillon,Le Pen,2017-04-18,58.0,OpinionWay,19
+2017,Fillon,Le Pen,2017-04-17,57.0,Elabe,20
+2017,Fillon,Le Pen,2017-04-17,55.0,Ipsos,20
+2017,Fillon,Le Pen,2017-04-17,58.0,OpinionWay,20
+2017,Fillon,Le Pen,2017-04-17,56.0,Kantar Sofres Archiv,20
+2017,Fillon,Le Pen,2017-04-16,60.0,OpinionWay,21
+2017,Fillon,Le Pen,2017-04-15,64.0,Le Terrain***,22
+2017,Fillon,Le Pen,2017-04-14,58.0,BVA,23
+2017,Fillon,Le Pen,2017-04-14,54.0,Ifop-Fiducial[perman,23
+2017,Fillon,Le Pen,2017-04-13,56.0,Ipsos,24
+2017,Fillon,Le Pen,2017-04-13,52.5,Odoxa,24
+2017,Fillon,Le Pen,2017-04-13,58.0,Harris Interactive A,24
+2017,Fillon,Le Pen,2017-04-13,58.0,OpinionWay,24
+2017,Fillon,Le Pen,2017-04-13,54.0,Ifop-Fiducial[perman,24
+2017,Fillon,Le Pen,2017-04-12,58.0,Elabe,25
+2017,Fillon,Le Pen,2017-04-12,59.0,OpinionWay,25
+2017,Fillon,Le Pen,2017-04-12,55.0,Ifop-Fiducial[perman,25
+2017,Fillon,Le Pen,2017-04-11,58.0,OpinionWay,26
+2017,Fillon,Le Pen,2017-04-11,54.5,Ifop-Fiducial[perman,26
+2017,Fillon,Le Pen,2017-04-10,58.0,Elabe,27
+2017,Fillon,Le Pen,2017-04-10,57.0,OpinionWay,27
+2017,Fillon,Le Pen,2017-04-10,54.0,Ifop-Fiducial[perman,27
+2017,Fillon,Le Pen,2017-04-09,57.0,OpinionWay,28
+2017,Fillon,Le Pen,2017-04-07,55.0,Kantar Sofres Archiv,30
+2017,Fillon,Le Pen,2017-04-07,53.0,Ifop-Fiducial[perman,30
+2017,Fillon,Le Pen,2017-04-06,57.0,OpinionWay,31
+2017,Fillon,Le Pen,2017-04-06,53.5,Ifop-Fiducial[perman,31
+2017,Fillon,Le Pen,2017-04-05,57.0,Elabe,32
+2017,Fillon,Le Pen,2017-04-05,56.0,OpinionWay,32
+2017,Fillon,Le Pen,2017-04-05,53.5,Ifop-Fiducial[perman,32
+2017,Fillon,Le Pen,2017-04-04,56.0,OpinionWay,33
+2017,Fillon,Le Pen,2017-04-04,54.0,Ifop-Fiducial[perman,33
+2017,Fillon,Le Pen,2017-04-03,56.0,OpinionWay,34
+2017,Fillon,Le Pen,2017-04-03,53.0,Ifop-Fiducial[perman,34
+2017,Fillon,Le Pen,2017-04-02,54.0,Ipsos,35
+2017,Fillon,Le Pen,2017-04-02,58.0,OpinionWay,35
+2017,Fillon,Le Pen,2017-03-31,53.0,Ifop-Fiducial[perman,37
+2017,Fillon,Le Pen,2017-03-30,58.0,OpinionWay,38
+2017,Fillon,Le Pen,2017-03-30,53.5,Ifop-Fiducial[perman,38
+2017,Fillon,Le Pen,2017-03-29,54.0,Elabe,39
+2017,Fillon,Le Pen,2017-03-29,60.0,OpinionWay,39
+2017,Fillon,Le Pen,2017-03-29,54.0,Ifop-Fiducial[perman,39
+2017,Fillon,Le Pen,2017-03-28,60.0,OpinionWay,40
+2017,Fillon,Le Pen,2017-03-28,54.5,Ifop-Fiducial[perman,40
+2017,Fillon,Le Pen,2017-03-27,58.0,OpinionWay,41
+2017,Fillon,Le Pen,2017-03-27,55.0,Ifop-Fiducial[perman,41
+2017,Fillon,Le Pen,2017-03-27,62.0,Le Terrain***,41
+2017,Fillon,Le Pen,2017-03-26,58.0,OpinionWay,42
+2017,Fillon,Le Pen,2017-03-24,56.5,Ifop-Fiducial[perman,44
+2017,Fillon,Le Pen,2017-03-23,57.0,OpinionWay,45
+2017,Fillon,Le Pen,2017-03-23,55.5,Ifop-Fiducial[perman,45
+2017,Fillon,Le Pen,2017-03-22,58.0,Harris Interactive,46
+2017,Fillon,Le Pen,2017-03-22,57.0,OpinionWay,46
+2017,Fillon,Le Pen,2017-03-22,55.5,Ifop-Fiducial[perman,46
+2017,Fillon,Le Pen,2017-03-21,54.0,Elabe,47
+2017,Fillon,Le Pen,2017-03-21,56.0,OpinionWay,47
+2017,Fillon,Le Pen,2017-03-21,55.0,Ifop-Fiducial[perman,47
+2017,Fillon,Le Pen,2017-03-20,55.5,Ifop-Fiducial[perman,48
+2017,Fillon,Le Pen,2017-03-20,55.0,OpinionWay,48
+2017,Fillon,Le Pen,2017-03-19,56.0,Elabe,49
+2017,Fillon,Le Pen,2017-03-19,55.0,OpinionWay,49
+2017,Fillon,Le Pen,2017-03-17,56.0,Ifop-Fiducial[perman,51
+2017,Fillon,Le Pen,2017-03-16,57.0,Odoxa,52
+2017,Fillon,Le Pen,2017-03-16,55.0,OpinionWay,52
+2017,Fillon,Le Pen,2017-03-16,56.0,Ifop-Fiducial[perman,52
+2017,Fillon,Le Pen,2017-03-15,56.0,OpinionWay,53
+2017,Fillon,Le Pen,2017-03-15,57.0,Ifop-Fiducial[perman,53
+2017,Fillon,Le Pen,2017-03-14,56.0,OpinionWay,54
+2017,Fillon,Le Pen,2017-03-14,57.0,Ifop-Fiducial[perman,54
+2017,Fillon,Le Pen,2017-03-13,57.0,OpinionWay,55
+2017,Fillon,Le Pen,2017-03-13,55.5,Future Thinking,55
+2017,Fillon,Le Pen,2017-03-13,57.0,Ifop-Fiducial[perman,55
+2017,Fillon,Le Pen,2017-03-12,58.0,OpinionWay,56
+2017,Fillon,Le Pen,2017-03-10,57.0,Ifop-Fiducial[perman,58
+2017,Fillon,Le Pen,2017-03-09,60.0,OpinionWay,59
+2017,Fillon,Le Pen,2017-03-09,56.5,Ifop-Fiducial[perman,59
+2017,Fillon,Le Pen,2017-03-08,59.0,Harris Interactive,60
+2017,Fillon,Le Pen,2017-03-08,62.0,OpinionWay,60
+2017,Fillon,Le Pen,2017-03-08,57.0,Ifop-Fiducial[perman,60
+2017,Fillon,Le Pen,2017-03-07,60.0,OpinionWay,61
+2017,Fillon,Le Pen,2017-03-07,56.5,Ifop-Fiducial[perman,61
+2017,Fillon,Le Pen,2017-03-06,60.0,Elabe,62
+2017,Fillon,Le Pen,2017-03-06,58.0,OpinionWay,62
+2017,Fillon,Le Pen,2017-03-06,57.0,Ifop-Fiducial[perman,62
+2017,Fillon,Le Pen,2017-03-05,56.0,OpinionWay,63
+2017,Fillon,Le Pen,2017-03-05,55.0,Ipsos,63
+2017,Fillon,Le Pen,2017-03-03,57.0,Ifop-Fiducial[perman,65
+2017,Fillon,Le Pen,2017-03-02,58.0,Elabe,66
+2017,Fillon,Le Pen,2017-03-02,57.0,OpinionWay,66
+2017,Fillon,Le Pen,2017-03-02,57.5,Ifop-Fiducial[perman,66
+2017,Fillon,Le Pen,2017-03-01,60.0,OpinionWay,67
+2017,Fillon,Le Pen,2017-03-01,58.0,Ifop-Fiducial[perman,67
+2017,Fillon,Le Pen,2017-02-28,60.0,OpinionWay,68
+2017,Fillon,Le Pen,2017-02-28,58.5,Ifop-Fiducial[perman,68
+2017,Fillon,Le Pen,2017-02-27,58.0,OpinionWay,69
+2017,Fillon,Le Pen,2017-02-27,58.0,Ifop-Fiducial[perman,69
+2017,Fillon,Le Pen,2017-02-26,58.0,OpinionWay,70
+2017,Fillon,Le Pen,2017-02-24,55.0,Kantar Sofres Archiv,72
+2017,Fillon,Le Pen,2017-02-24,58.0,Ifop-Fiducial[perman,72
+2017,Fillon,Le Pen,2017-02-23,57.5,Odoxa,73
+2017,Fillon,Le Pen,2017-02-23,58.0,OpinionWay,73
+2017,Fillon,Le Pen,2017-02-23,58.0,Ifop-Fiducial[perman,73
+2017,Fillon,Le Pen,2017-02-22,57.0,Harris Interactive,74
+2017,Fillon,Le Pen,2017-02-22,58.0,OpinionWay,74
+2017,Fillon,Le Pen,2017-02-22,57.0,Ifop-Fiducial Archiv,74
+2017,Fillon,Le Pen,2017-02-21,58.0,OpinionWay,75
+2017,Fillon,Le Pen,2017-02-21,57.0,Ifop-Fiducial Archiv,75
+2017,Fillon,Le Pen,2017-02-20,55.0,BVA Archived 12 Marc,76
+2017,Fillon,Le Pen,2017-02-20,56.0,Elabe,76
+2017,Fillon,Le Pen,2017-02-20,57.0,OpinionWay,76
+2017,Fillon,Le Pen,2017-02-20,56.0,Ifop-Fiducial Archiv,76
+2017,Fillon,Le Pen,2017-02-19,56.0,OpinionWay,77
+2017,Fillon,Le Pen,2017-02-17,56.0,Ifop-Fiducial Archiv,79
+2017,Fillon,Le Pen,2017-02-16,57.0,OpinionWay,80
+2017,Fillon,Le Pen,2017-02-16,56.5,Ifop-Fiducial Archiv,80
+2017,Fillon,Le Pen,2017-02-15,57.0,OpinionWay,81
+2017,Fillon,Le Pen,2017-02-15,56.0,Ifop-Fiducial Archiv,81
+2017,Fillon,Le Pen,2017-02-14,58.0,OpinionWay,82
+2017,Fillon,Le Pen,2017-02-14,56.5,Ifop-Fiducial Archiv,82
+2017,Fillon,Le Pen,2017-02-13,59.0,OpinionWay,83
+2017,Fillon,Le Pen,2017-02-13,56.0,Ifop-Fiducial Archiv,83
+2017,Fillon,Le Pen,2017-02-12,58.0,OpinionWay,84
+2017,Fillon,Le Pen,2017-02-10,55.0,Ifop-Fiducial Archiv,86
+2017,Fillon,Le Pen,2017-02-09,60.0,OpinionWay,87
+2017,Fillon,Le Pen,2017-02-09,56.0,Ifop-Fiducial Archiv,87
+2017,Fillon,Le Pen,2017-02-08,56.0,Elabe,88
+2017,Fillon,Le Pen,2017-02-08,60.0,OpinionWay,88
+2017,Fillon,Le Pen,2017-02-08,55.0,Ifop-Fiducial Archiv,88
+2017,Fillon,Le Pen,2017-02-07,62.0,OpinionWay,89
+2017,Fillon,Le Pen,2017-02-07,56.0,Ifop-Fiducial Archiv,89
+2017,Fillon,Le Pen,2017-02-06,55.0,Elabe,90
+2017,Fillon,Le Pen,2017-02-06,60.0,OpinionWay,90
+2017,Fillon,Le Pen,2017-02-06,55.0,Ifop-Fiducial Archiv,90
+2017,Fillon,Le Pen,2017-02-05,61.0,OpinionWay,91
+2017,Fillon,Le Pen,2017-02-03,58.0,Ifop-Fiducial Archiv,93
+2017,Fillon,Le Pen,2017-02-02,60.0,BVA Archived 4 Febru,94
+2017,Fillon,Le Pen,2017-02-02,59.0,Ifop-Fiducial Archiv,94
+2017,Fillon,Le Pen,2017-02-01,60.0,Ifop-Fiducial Archiv,95
+2017,Fillon,Le Pen,2017-01-31,59.0,Elabe,96
+2017,Fillon,Le Pen,2017-01-27,60.0,Kantar Sofres Archiv,100
+2017,Fillon,Le Pen,2017-01-20,62.0,Ipsos,107
+2017,Fillon,Le Pen,2017-01-08,63.0,BVA Archived 27 Janu,119
+2017,Fillon,Le Pen,2017-01-06,64.0,Ifop-Fiducial,121
+2017,Fillon,Le Pen,2016-12-04,67.0,BVA Archived 20 Dece,154
+2017,Fillon,Le Pen,2016-11-30,65.0,Ifop-Fiducial,158
+2017,Fillon,Le Pen,2016-11-29,66.0,Elabe,159
+2017,Fillon,Le Pen,2016-11-28,66.0,Kantar Sofres Archiv,160
+2017,Fillon,Le Pen,2016-11-27,67.0,Harris Interactive,161
+2017,Fillon,Le Pen,2016-11-25,71.0,Odoxa,163
+2017,Fillon,Le Pen,2016-09-11,61.0,BVA Archived 27 Sept,238
+2017,Fillon,Le Pen,2016-06-17,60.0,Ifop-Fiducial,324
+2017,Fillon,Le Pen,2016-06-12,65.0,BVA Archived 5 Febru,329
+2017,Fillon,Le Pen,2016-05-16,65.0,BVA Archived 5 Febru,356
+2017,Fillon,Le Pen,2016-04-17,64.0,BVA Archived 5 Febru,385
+2017,Fillon,Le Pen,2016-04-14,63.0,Ifop-Fiducial,388
+2017,Fillon,Le Pen,2014-09-04,57.0,Ifop,976
+2017,Macron,Fillon,2017-04-21,65.0,Odoxa,16
+2017,Macron,Fillon,2017-04-20,65.0,Elabe,17
+2017,Macron,Fillon,2017-04-20,66.0,Harris Interactive,17
+2017,Macron,Fillon,2017-04-19,67.0,BVA Archived 20 Apri,18
+2017,Macron,Fillon,2017-04-19,68.0,Harris Interactive,18
+2017,Macron,Fillon,2017-04-17,65.0,Elabe,20
+2017,Macron,Fillon,2017-04-17,64.0,Ipsos,20
+2017,Macron,Fillon,2017-04-17,65.0,Kantar Sofres Archiv,20
+2017,Macron,Fillon,2017-04-15,67.0,Le Terrain***,22
+2017,Macron,Fillon,2017-04-14,64.0,BVA,23
+2017,Macron,Fillon,2017-04-13,64.0,Ipsos,24
+2017,Macron,Fillon,2017-04-13,67.0,Odoxa,24
+2017,Macron,Fillon,2017-04-13,70.0,Harris Interactive A,24
+2017,Macron,Fillon,2017-04-12,65.0,Elabe,25
+2017,Macron,Fillon,2017-04-10,65.0,Elabe,27
+2017,Macron,Fillon,2017-04-07,66.0,Kantar Sofres Archiv,30
+2017,Macron,Fillon,2017-03-27,72.0,Le Terrain***,41
+2017,Macron,Fillon,2017-03-05,66.0,Ipsos[permanent dead,63
+2017,Macron,Fillon,2017-01-27,58.0,Kantar Sofres Archiv,100
+2017,Macron,Fillon,2017-01-20,54.0,Ipsos,107
+2017,Macron,Fillon,2017-01-06,52.0,Ifop-Fiducial,121
+2017,Mélenchon,Macron,2017-04-21,40.0,Odoxa,16
+2017,Mélenchon,Macron,2017-04-20,41.0,Elabe,17
+2017,Mélenchon,Macron,2017-04-20,41.0,Harris Interactive,17
+2017,Mélenchon,Macron,2017-04-19,40.0,BVA Archived 20 Apri,18
+2017,Mélenchon,Macron,2017-04-19,40.0,Harris Interactive,18
+2017,Mélenchon,Macron,2017-04-17,41.0,Elabe,20
+2017,Mélenchon,Macron,2017-04-17,43.0,Ipsos,20
+2017,Mélenchon,Macron,2017-04-17,42.0,Kantar Sofres Archiv,20
+2017,Mélenchon,Macron,2017-04-15,42.0,Le Terrain***,22
+2017,Mélenchon,Macron,2017-04-14,42.0,BVA,23
+2017,Mélenchon,Macron,2017-04-13,45.0,Ipsos,24
+2017,Mélenchon,Macron,2017-04-13,40.0,Odoxa,24
+2017,Mélenchon,Macron,2017-04-13,42.0,Harris Interactive A,24
+2017,Mélenchon,Macron,2017-04-12,46.0,Elabe,25
+2017,Mélenchon,Macron,2017-04-10,45.0,Elabe,27
+2017,Mélenchon,Macron,2017-04-07,47.0,Kantar Sofres Archiv,30
+2017,Mélenchon,Macron,2017-03-27,43.0,Le Terrain***,41
+2017,Mélenchon,Fillon,2017-04-20,56.0,Elabe,17
+2017,Mélenchon,Fillon,2017-04-20,56.0,Harris Interactive,17
+2017,Mélenchon,Fillon,2017-04-19,58.0,BVA Archived 20 Apri,18
+2017,Mélenchon,Fillon,2017-04-19,58.0,Harris Interactive,18
+2017,Mélenchon,Fillon,2017-04-17,57.0,Elabe,20
+2017,Mélenchon,Fillon,2017-04-17,58.0,Ipsos,20
+2017,Mélenchon,Fillon,2017-04-17,57.0,Kantar Sofres Archiv,20
+2017,Mélenchon,Fillon,2017-04-15,60.0,Le Terrain***,22
+2017,Mélenchon,Fillon,2017-04-14,58.0,BVA,23
+2017,Mélenchon,Fillon,2017-04-13,60.0,Ipsos,24
+2017,Mélenchon,Fillon,2017-04-12,59.0,Elabe,25
+2017,Mélenchon,Fillon,2017-04-10,59.0,Elabe,27
+2017,Mélenchon,Fillon,2017-03-27,63.0,Le Terrain***,41
+2017,Mélenchon,Le Pen,2017-04-21,54.0,Odoxa,16
+2017,Mélenchon,Le Pen,2017-04-20,59.0,Odoxa,17
+2017,Mélenchon,Le Pen,2017-04-20,60.0,Elabe,17
+2017,Mélenchon,Le Pen,2017-04-20,61.0,Harris Interactive,17
+2017,Mélenchon,Le Pen,2017-04-19,60.0,BVA Archived 20 Apri,18
+2017,Mélenchon,Le Pen,2017-04-19,60.0,Harris Interactive,18
+2017,Mélenchon,Le Pen,2017-04-17,58.0,Elabe,20
+2017,Mélenchon,Le Pen,2017-04-17,57.0,Ipsos,20
+2017,Mélenchon,Le Pen,2017-04-17,57.0,Kantar Sofres Archiv,20
+2017,Mélenchon,Le Pen,2017-04-15,64.0,Le Terrain***,22
+2017,Mélenchon,Le Pen,2017-04-14,60.0,BVA,23
+2017,Mélenchon,Le Pen,2017-04-13,60.0,Ipsos,24
+2017,Mélenchon,Le Pen,2017-04-13,58.0,Odoxa,24
+2017,Mélenchon,Le Pen,2017-04-13,64.0,Harris Interactive A,24
+2017,Mélenchon,Le Pen,2017-04-12,63.0,Elabe,25
+2017,Mélenchon,Le Pen,2017-04-10,61.0,Elabe,27
+2017,Mélenchon,Le Pen,2017-04-07,57.0,Kantar Sofres Archiv,30
+2017,Mélenchon,Le Pen,2017-03-27,68.0,Le Terrain***,41
+2017,Hollande,Le Pen,2016-10-20,49.0,Ifop-Fiducial,199
+2017,Hollande,Le Pen,2016-04-15,47.0,Odoxa,387
+2017,Hollande,Le Pen,2016-04-14,47.0,Ifop-Fiducial,388
+2017,Hollande,Le Pen,2016-01-15,54.0,Odoxa,478
+2017,Hollande,Le Pen,2015-12-13,60.0,Harris Interactive,511
+2017,Hollande,Le Pen,2015-04-30,48.0,Odoxa,738
+2017,Hollande,Le Pen,2015-04-16,52.0,OpinionWay,752
+2017,Hollande,Le Pen,2015-01-29,51.0,CSA Archived 21 Augu,829
+2017,Hollande,Le Pen,2015-01-23,55.0,Ifop,835
+2017,Hollande,Le Pen,2014-09-04,46.0,Ifop,976
+2017,Hollande,Le Pen,2014-04-13,54.0,OpinionWay,1120
+2017,Juppé,Le Pen,2016-10-20,68.0,Ifop-Fiducial,199
+2017,Juppé,Le Pen,2016-10-16,68.0,BVA Archived 27 Octo,203
+2017,Juppé,Le Pen,2016-09-11,66.0,BVA Archived 27 Sept,238
+2017,Juppé,Le Pen,2016-07-10,68.0,BVA Archived 5 Febru,301
+2017,Juppé,Le Pen,2016-06-17,67.0,Ifop-Fiducial,324
+2017,Juppé,Le Pen,2016-06-12,70.0,BVA Archived 5 Febru,329
+2017,Juppé,Le Pen,2016-05-16,70.0,BVA Archived 5 Febru,356
+2017,Juppé,Le Pen,2016-04-17,70.0,BVA Archived 5 Febru,385
+2017,Juppé,Le Pen,2016-04-15,66.0,Odoxa,387
+2017,Juppé,Le Pen,2016-04-14,67.0,Ifop-Fiducial,388
+2017,Juppé,Le Pen,2016-01-15,70.0,Odoxa,478
+2017,Juppé,Le Pen,2015-12-15,70.0,TNS Sofres Archived ,509
+2017,Juppé,Le Pen,2015-12-13,71.0,Harris Interactive,511
+2017,Juppé,Le Pen,2015-05-22,67.0,Odoxa,716
+2017,Juppé,Le Pen,2015-04-16,70.0,OpinionWay,752
+2017,Juppé,Le Pen,2015-01-29,62.0,CSA Archived 21 Augu,829
+2017,Juppé,Le Pen,2014-09-04,64.0,Ifop,976
+2017,Hollande,Juppé,2016-01-15,30.0,Odoxa,478
+2017,Hollande,Juppé,2015-05-22,29.0,Odoxa,716
+2017,Hollande,Juppé,2015-04-16,30.0,OpinionWay,752
+2017,Hollande,Juppé,2015-01-23,40.0,Ifop,835
+2017,Hollande,Juppé,2014-09-04,34.0,Ifop,976
+2017,Sarkozy,Le Pen,2016-10-20,58.0,Ifop-Fiducial,199
+2017,Sarkozy,Le Pen,2016-10-16,58.0,BVA Archived 27 Octo,203
+2017,Sarkozy,Le Pen,2016-09-11,56.0,BVA Archived 27 Sept,238
+2017,Sarkozy,Le Pen,2016-07-10,58.0,BVA Archived 5 Febru,301
+2017,Sarkozy,Le Pen,2016-06-17,57.0,Ifop-Fiducial,324
+2017,Sarkozy,Le Pen,2016-06-12,61.0,BVA Archived 5 Febru,329
+2017,Sarkozy,Le Pen,2016-05-16,56.0,BVA Archived 5 Febru,356
+2017,Sarkozy,Le Pen,2016-04-17,60.0,BVA Archived 5 Febru,385
+2017,Sarkozy,Le Pen,2016-04-15,55.0,Odoxa,387
+2017,Sarkozy,Le Pen,2016-04-14,58.0,Ifop-Fiducial,388
+2017,Sarkozy,Le Pen,2016-01-15,56.0,Odoxa,478
+2017,Sarkozy,Le Pen,2015-12-15,64.0,TNS Sofres Archived ,509
+2017,Sarkozy,Le Pen,2015-12-13,62.0,Harris Interactive,511
+2017,Sarkozy,Le Pen,2015-05-22,59.0,Odoxa,716
+2017,Sarkozy,Le Pen,2015-04-30,59.0,Odoxa,738
+2017,Sarkozy,Le Pen,2015-04-16,63.0,OpinionWay,752
+2017,Sarkozy,Le Pen,2015-01-29,57.0,CSA Archived 21 Augu,829
+2017,Sarkozy,Le Pen,2015-01-23,60.0,Ifop,835
+2017,Sarkozy,Le Pen,2014-09-04,60.0,Ifop,976
+2017,Sarkozy,Le Pen,2014-04-13,60.0,OpinionWay,1120
+2017,Sarkozy,Le Pen,2013-04-28,69.0,CSA,1470
+2017,Hollande,Sarkozy,2016-01-15,46.0,Odoxa,478
+2017,Hollande,Sarkozy,2015-05-22,42.0,Odoxa,716
+2017,Hollande,Sarkozy,2015-04-30,40.0,Odoxa,738
+2017,Hollande,Sarkozy,2015-04-16,40.0,OpinionWay,752
+2017,Hollande,Sarkozy,2015-01-23,43.0,Ifop,835
+2017,Hollande,Sarkozy,2014-09-04,39.0,Ifop,976
+2017,Hollande,Sarkozy,2014-04-13,39.0,OpinionWay,1120
+2017,Hollande,Sarkozy,2013-04-28,39.0,CSA,1470
+2017,Hollande,Sarkozy,2013-04-17,47.0,OpinionWay,1481
+2017,Hollande,Sarkozy,2012-10-12,50.0,Ifop,1668
+2017,Le Pen,Le Pen,2016-09-11,58.0,BVA Archived 27 Sept,238
+2017,Le Pen,Le Pen,2016-06-17,57.0,Ifop-Fiducial,324
+2017,Le Pen,Le Pen,2016-06-12,63.0,BVA Archived 5 Febru,329
+2017,Le Pen,Le Pen,2016-05-16,58.0,BVA Archived 5 Febru,356
+2017,Le Pen,Le Pen,2016-04-17,61.0,BVA Archived 5 Febru,385
+2017,Le Pen,Le Pen,2016-04-14,60.0,Ifop-Fiducial,388
+2022,Macron,Le Pen,2022-04-22,56.5,Ipsos,2
+2022,Macron,Le Pen,2022-04-22,56.0,Cluster17,2
+2022,Macron,Le Pen,2022-04-22,55.5,Elabe,2
+2022,Macron,Le Pen,2022-04-22,55.0,Harris-Interactive,2
+2022,Macron,Le Pen,2022-04-22,57.0,Ipsos-Sopra Steria,2
+2022,Macron,Le Pen,2022-04-22,57.0,OpinionWay-Kéa,2
+2022,Macron,Le Pen,2022-04-22,55.0,Ifop-Fiducial,2
+2022,Macron,Le Pen,2022-04-21,55.5,BVA,3
+2022,Macron,Le Pen,2022-04-21,53.0,Odoxa,3
+2022,Macron,Le Pen,2022-04-21,56.0,OpinionWay-Kéa,3
+2022,Macron,Le Pen,2022-04-21,53.0,AtlasIntel,3
+2022,Macron,Le Pen,2022-04-21,56.0,YouGov,3
+2022,Macron,Le Pen,2022-04-21,57.5,Ipsos-Sopra Steria,3
+2022,Macron,Le Pen,2022-04-20,55.0,Cluster17,4
+2022,Macron,Le Pen,2022-04-20,56.5,Ipsos-Sopra Steria,4
+2022,Macron,Le Pen,2022-04-20,56.0,OpinionWay-Kéa,4
+2022,Macron,Le Pen,2022-04-20,55.5,Ifop-Fiducial,4
+2022,Macron,Le Pen,2022-04-19,54.5,Elabe,5
+2022,Macron,Le Pen,2022-04-19,56.5,Ipsos-Sopra Steria,5
+2022,Macron,Le Pen,2022-04-19,56.0,OpinionWay-Kéa,5
+2022,Macron,Le Pen,2022-04-19,55.0,Ifop-Fiducial,5
+2022,Macron,Le Pen,2022-04-18,53.5,Cluster17,6
+2022,Macron,Le Pen,2022-04-18,55.0,Kantar Archived 2022,6
+2022,Macron,Le Pen,2022-04-18,54.0,Harris-Interactive,6
+2022,Macron,Le Pen,2022-04-18,56.0,Ipsos-Sopra Steria,6
+2022,Macron,Le Pen,2022-04-18,54.5,Ifop-Fiducial,6
+2022,Macron,Le Pen,2022-04-16,55.5,Ipsos-Sopra Steria,8
+2022,Macron,Le Pen,2022-04-15,53.0,Odoxa,9
+2022,Macron,Le Pen,2022-04-15,56.0,Ipsos-Sopra Steria,9
+2022,Macron,Le Pen,2022-04-15,54.0,OpinionWay-Kéa,9
+2022,Macron,Le Pen,2022-04-15,53.5,Ifop-Fiducial,9
+2022,Macron,Le Pen,2022-04-14,53.0,Cluster17,10
+2022,Macron,Le Pen,2022-04-14,54.0,BVA,10
+2022,Macron,Le Pen,2022-04-14,53.0,OpinionWay,10
+2022,Macron,Le Pen,2022-04-14,52.0,AtlasIntel,10
+2022,Macron,Le Pen,2022-04-14,55.0,Ipsos-Sopra Steria,10
+2022,Macron,Le Pen,2022-04-14,53.5,Ifop-Fiducial,10
+2022,Macron,Le Pen,2022-04-14,53.0,OpinionWay-Kéa,10
+2022,Macron,Le Pen,2022-04-13,53.5,Elabe,11
+2022,Macron,Le Pen,2022-04-13,53.0,OpinionWay-Kéa,11
+2022,Macron,Le Pen,2022-04-13,55.0,Ipsos-Sopra Steria,11
+2022,Macron,Le Pen,2022-04-13,53.0,Ifop-Fiducial,11
+2022,Macron,Le Pen,2022-04-12,54.0,OpinionWay-Kéa,12
+2022,Macron,Le Pen,2022-04-12,52.5,Ifop-Fiducial,12
+2022,Macron,Le Pen,2022-04-11,53.0,Harris-Interactive,13
+2022,Macron,Le Pen,2022-04-11,54.0,OpinionWay,13
+2022,Macron,Le Pen,2022-04-11,55.0,OpinionWay-Kéa,13
+2022,Macron,Le Pen,2022-04-11,52.5,Ifop-Fiducial,13
+2022,Macron,Le Pen,2022-04-10,54.5,Odoxa,14
+2022,Macron,Le Pen,2022-04-10,54.0,Ipsos-Sopra Steria,14
+2022,Macron,Le Pen,2022-04-10,52.0,Elabe,14
+2022,Macron,Le Pen,2022-04-10,54.0,OpinionWay,14
+2022,Macron,Le Pen,2022-04-10,54.0,Ipsos,14
+2022,Macron,Le Pen,2022-04-10,51.0,Ifop-Fiducial,14
+2022,Macron,Le Pen,2022-04-08,51.5,Harris-Interactive,16
+2022,Macron,Le Pen,2022-04-08,51.0,Elabe,16
+2022,Macron,Le Pen,2022-04-08,53.0,Ipsos-Sopra Steria,16
+2022,Macron,Le Pen,2022-04-08,54.0,OpinionWay-Kéa,16
+2022,Macron,Le Pen,2022-04-08,52.0,Ifop-Fiducial,16
+2022,Macron,Le Pen,2022-04-07,53.0,BVA,17
+2022,Macron,Le Pen,2022-04-07,53.0,Ipsos-Sopra Steria,17
+2022,Macron,Le Pen,2022-04-07,53.0,OpinionWay-Kéa,17
+2022,Macron,Le Pen,2022-04-07,52.0,Ifop-Fiducial,17
+2022,Macron,Le Pen,2022-04-07,51.0,YouGov,17
+2022,Macron,Le Pen,2022-04-06,55.0,Odoxa,18
+2022,Macron,Le Pen,2022-04-06,49.5,AtlasIntel,18
+2022,Macron,Le Pen,2022-04-06,54.0,Ipsos-Sopra Steria,18
+2022,Macron,Le Pen,2022-04-06,53.0,OpinionWay-Kéa,18
+2022,Macron,Le Pen,2022-04-06,52.5,Ifop-Fiducial,18
+2022,Macron,Le Pen,2022-04-05,53.0,Elabe,19
+2022,Macron,Le Pen,2022-04-05,54.0,Ipsos-Sopra Steria,19
+2022,Macron,Le Pen,2022-04-05,53.0,OpinionWay-Kéa,19
+2022,Macron,Le Pen,2022-04-05,53.0,Ifop-Fiducial,19
+2022,Macron,Le Pen,2022-04-04,54.0,Ipsos,20
+2022,Macron,Le Pen,2022-04-04,51.5,Harris-Interactive,20
+2022,Macron,Le Pen,2022-04-04,53.0,OpinionWay-Kéa,20
+2022,Macron,Le Pen,2022-04-04,54.0,Ipsos-Sopra Steria,20
+2022,Macron,Le Pen,2022-04-04,53.0,Ifop-Fiducial,20
+2022,Macron,Le Pen,2022-04-02,53.0,Ipsos-Sopra Steria,22
+2022,Macron,Le Pen,2022-04-01,53.0,Ifop,23
+2022,Macron,Le Pen,2022-04-01,53.0,Elabe,23
+2022,Macron,Le Pen,2022-04-01,55.0,OpinionWay-Kéa,23
+2022,Macron,Le Pen,2022-04-01,54.0,Ipsos-Sopra Steria,23
+2022,Macron,Le Pen,2022-04-01,53.5,Ifop-Fiducial,23
+2022,Macron,Le Pen,2022-03-31,54.5,BVA,24
+2022,Macron,Le Pen,2022-03-31,54.0,YouGov,24
+2022,Macron,Le Pen,2022-03-31,55.0,OpinionWay-Kéa,24
+2022,Macron,Le Pen,2022-03-31,54.0,Ipsos-Sopra Steria,24
+2022,Macron,Le Pen,2022-03-31,54.0,Ifop-Fiducial,24
+2022,Macron,Le Pen,2022-03-30,52.5,Elabe,25
+2022,Macron,Le Pen,2022-03-30,55.0,OpinionWay-Kéa,25
+2022,Macron,Le Pen,2022-03-30,55.0,Ipsos-Sopra Steria,25
+2022,Macron,Le Pen,2022-03-30,53.5,Ifop-Fiducial,25
+2022,Macron,Le Pen,2022-03-29,56.0,OpinionWay-Kéa,26
+2022,Macron,Le Pen,2022-03-29,56.0,Ipsos-Sopra Steria,26
+2022,Macron,Le Pen,2022-03-29,53.0,Ifop-Fiducial,26
+2022,Macron,Le Pen,2022-03-28,54.0,Harris-Interactive,27
+2022,Macron,Le Pen,2022-03-28,56.0,OpinionWay-Kéa,27
+2022,Macron,Le Pen,2022-03-28,57.0,Ipsos-Sopra Steria,27
+2022,Macron,Le Pen,2022-03-28,53.0,Ifop-Fiducial,27
+2022,Macron,Le Pen,2022-03-26,58.0,Ipsos-Sopra Steria,29
+2022,Macron,Le Pen,2022-03-25,55.0,OpinionWay-Kéa,30
+2022,Macron,Le Pen,2022-03-25,58.0,Ipsos-Sopra Steria,30
+2022,Macron,Le Pen,2022-03-25,53.5,Ifop-Fiducial,30
+2022,Macron,Le Pen,2022-03-24,57.0,Ipsos,31
+2022,Macron,Le Pen,2022-03-24,55.0,OpinionWay-Kéa,31
+2022,Macron,Le Pen,2022-03-24,59.0,Ipsos-Sopra Steria,31
+2022,Macron,Le Pen,2022-03-24,54.0,Ifop-Fiducial,31
+2022,Macron,Le Pen,2022-03-23,56.0,BVA,32
+2022,Macron,Le Pen,2022-03-23,56.0,OpinionWay-Kéa,32
+2022,Macron,Le Pen,2022-03-23,59.0,Ipsos-Sopra Steria,32
+2022,Macron,Le Pen,2022-03-23,54.5,Ifop-Fiducial,32
+2022,Macron,Le Pen,2022-03-22,56.0,OpinionWay-Kéa,33
+2022,Macron,Le Pen,2022-03-22,59.0,Ipsos-Sopra Steria,33
+2022,Macron,Le Pen,2022-03-22,55.0,Ifop-Fiducial,33
+2022,Macron,Le Pen,2022-03-21,56.0,Elabe,34
+2022,Macron,Le Pen,2022-03-21,57.0,Harris-Interactive,34
+2022,Macron,Le Pen,2022-03-21,57.0,OpinionWay-Kéa,34
+2022,Macron,Le Pen,2022-03-21,61.0,Ipsos-Sopra Steria,34
+2022,Macron,Le Pen,2022-03-21,56.0,Ifop-Fiducial,34
+2022,Macron,Le Pen,2022-03-19,62.0,Ipsos-Sopra Steria,36
+2022,Macron,Le Pen,2022-03-18,62.0,Ifop,37
+2022,Macron,Le Pen,2022-03-18,58.0,OpinionWay-Kéa,37
+2022,Macron,Le Pen,2022-03-18,62.0,Ipsos-Sopra Steria,37
+2022,Macron,Le Pen,2022-03-18,57.0,Ifop-Fiducial,37
+2022,Macron,Le Pen,2022-03-17,58.0,OpinionWay-Kéa,38
+2022,Macron,Le Pen,2022-03-17,61.0,Ipsos-Sopra Steria,38
+2022,Macron,Le Pen,2022-03-17,57.5,Ifop-Fiducial,38
+2022,Macron,Le Pen,2022-03-16,58.0,BVA,39
+2022,Macron,Le Pen,2022-03-16,59.5,Elabe,39
+2022,Macron,Le Pen,2022-03-16,58.0,OpinionWay-Kéa,39
+2022,Macron,Le Pen,2022-03-16,61.0,Ipsos-Sopra Steria,39
+2022,Macron,Le Pen,2022-03-16,57.0,Ifop-Fiducial,39
+2022,Macron,Le Pen,2022-03-15,58.0,OpinionWay-Kéa,40
+2022,Macron,Le Pen,2022-03-15,60.0,Ipsos-Sopra Steria,40
+2022,Macron,Le Pen,2022-03-15,58.0,Ifop-Fiducial,40
+2022,Macron,Le Pen,2022-03-14,58.0,Harris-Interactive,41
+2022,Macron,Le Pen,2022-03-14,58.0,OpinionWay-Kéa,41
+2022,Macron,Le Pen,2022-03-14,59.0,Ipsos,41
+2022,Macron,Le Pen,2022-03-14,60.0,Ipsos-Sopra Steria,41
+2022,Macron,Le Pen,2022-03-14,58.0,Ifop-Fiducial,41
+2022,Macron,Le Pen,2022-03-12,60.0,Ipsos-Sopra Steria,43
+2022,Macron,Le Pen,2022-03-11,58.0,Odoxa,44
+2022,Macron,Le Pen,2022-03-11,59.0,OpinionWay-Kéa,44
+2022,Macron,Le Pen,2022-03-11,57.5,Ifop-Fiducial,44
+2022,Macron,Le Pen,2022-03-10,59.0,OpinionWay-Kéa,45
+2022,Macron,Le Pen,2022-03-10,57.5,Ifop-Fiducial,45
+2022,Macron,Le Pen,2022-03-09,59.0,BVA,46
+2022,Macron,Le Pen,2022-03-09,59.0,OpinionWay-Kéa,46
+2022,Macron,Le Pen,2022-03-09,57.0,Ifop-Fiducial,46
+2022,Macron,Le Pen,2022-03-08,61.0,Elabe,47
+2022,Macron,Le Pen,2022-03-08,59.0,OpinionWay-Kéa,47
+2022,Macron,Le Pen,2022-03-08,56.0,Ifop-Fiducial,47
+2022,Macron,Le Pen,2022-03-07,55.0,Harris-Interactive,48
+2022,Macron,Le Pen,2022-03-07,59.0,OpinionWay-Kéa,48
+2022,Macron,Le Pen,2022-03-07,56.0,Ifop-Fiducial,48
+2022,Macron,Le Pen,2022-03-04,57.0,OpinionWay-Kéa,51
+2022,Macron,Le Pen,2022-03-04,56.5,Ifop-Fiducial,51
+2022,Macron,Le Pen,2022-03-03,59.0,Ipsos,52
+2022,Macron,Le Pen,2022-03-03,56.0,OpinionWay-Kéa,52
+2022,Macron,Le Pen,2022-03-03,56.5,Ifop-Fiducial,52
+2022,Macron,Le Pen,2022-03-02,60.0,BVA,53
+2022,Macron,Le Pen,2022-03-02,55.0,OpinionWay-Kéa,53
+2022,Macron,Le Pen,2022-03-02,56.5,Ifop-Fiducial,53
+2022,Macron,Le Pen,2022-03-01,54.0,OpinionWay-Kéa,54
+2022,Macron,Le Pen,2022-03-01,56.5,Ifop-Fiducial,54
+2022,Macron,Le Pen,2022-02-28,57.5,Elabe,55
+2022,Macron,Le Pen,2022-02-28,55.0,Harris-Interactive,55
+2022,Macron,Le Pen,2022-02-28,54.0,OpinionWay-Kéa,55
+2022,Macron,Le Pen,2022-02-28,56.5,Ifop-Fiducial,55
+2022,Macron,Le Pen,2022-02-27,59.0,Ipsos,56
+2022,Macron,Le Pen,2022-02-25,55.0,OpinionWay-Kéa,58
+2022,Macron,Le Pen,2022-02-25,56.0,Ifop-Fiducial,58
+2022,Macron,Le Pen,2022-02-24,56.0,OpinionWay-Kéa,59
+2022,Macron,Le Pen,2022-02-24,55.0,Ifop-Fiducial,59
+2022,Macron,Le Pen,2022-02-23,56.0,OpinionWay-Kéa,60
+2022,Macron,Le Pen,2022-02-23,55.5,Ifop-Fiducial,60
+2022,Macron,Le Pen,2022-02-22,55.5,Elabe,61
+2022,Macron,Le Pen,2022-02-22,55.0,OpinionWay-Kéa,61
+2022,Macron,Le Pen,2022-02-22,55.5,Ifop-Fiducial,61
+2022,Macron,Le Pen,2022-02-21,55.0,Harris-Interactive,62
+2022,Macron,Le Pen,2022-02-21,55.0,OpinionWay-Kéa,62
+2022,Macron,Le Pen,2022-02-21,56.0,Ifop-Fiducial,62
+2022,Macron,Le Pen,2022-02-18,56.0,OpinionWay-Kéa,65
+2022,Macron,Le Pen,2022-02-18,55.0,Ifop-Fiducial,65
+2022,Macron,Le Pen,2022-02-17,56.0,OpinionWay-Kéa,66
+2022,Macron,Le Pen,2022-02-17,54.5,Ifop-Fiducial,66
+2022,Macron,Le Pen,2022-02-16,56.0,BVA,67
+2022,Macron,Le Pen,2022-02-16,56.0,Odoxa,67
+2022,Macron,Le Pen,2022-02-16,57.0,Elabe,67
+2022,Macron,Le Pen,2022-02-16,57.0,OpinionWay-Kéa,67
+2022,Macron,Le Pen,2022-02-16,55.0,Ifop-Fiducial,67
+2022,Macron,Le Pen,2022-02-15,57.0,OpinionWay-Kéa,68
+2022,Macron,Le Pen,2022-02-15,55.0,Ifop-Fiducial,68
+2022,Macron,Le Pen,2022-02-14,56.0,Harris-Interactive,69
+2022,Macron,Le Pen,2022-02-14,56.0,OpinionWay-Kéa,69
+2022,Macron,Le Pen,2022-02-14,55.0,Ifop-Fiducial,69
+2022,Macron,Le Pen,2022-02-11,56.0,OpinionWay-Kéa,72
+2022,Macron,Le Pen,2022-02-11,55.0,Ifop-Fiducial,72
+2022,Macron,Le Pen,2022-02-10,55.0,OpinionWay-Kéa,73
+2022,Macron,Le Pen,2022-02-10,54.5,Ifop-Fiducial,73
+2022,Macron,Le Pen,2022-02-09,56.0,BVA,74
+2022,Macron,Le Pen,2022-02-09,55.0,OpinionWay-Kéa,74
+2022,Macron,Le Pen,2022-02-09,54.0,Ifop-Fiducial,74
+2022,Macron,Le Pen,2022-02-08,56.0,Elabe,75
+2022,Macron,Le Pen,2022-02-08,55.0,OpinionWay-Kéa,75
+2022,Macron,Le Pen,2022-02-08,55.0,Ifop-Fiducial,75
+2022,Macron,Le Pen,2022-02-07,56.0,Harris-Interactive,76
+2022,Macron,Le Pen,2022-02-07,56.0,OpinionWay-Kéa,76
+2022,Macron,Le Pen,2022-02-07,55.5,Ifop-Fiducial,76
+2022,Macron,Le Pen,2022-02-07,57.0,Ipsos-Sopra Steria,76
+2022,Macron,Le Pen,2022-02-04,56.0,OpinionWay-Kéa,79
+2022,Macron,Le Pen,2022-02-04,55.5,Ifop-Fiducial,79
+2022,Macron,Le Pen,2022-02-03,57.0,Ipsos,80
+2022,Macron,Le Pen,2022-02-03,56.0,OpinionWay-Kéa,80
+2022,Macron,Le Pen,2022-02-03,55.0,Ifop-Fiducial,80
+2022,Macron,Le Pen,2022-02-02,56.0,Elabe,81
+2022,Macron,Le Pen,2022-02-02,55.0,OpinionWay-Kéa,81
+2022,Macron,Le Pen,2022-02-02,55.0,Ifop-Fiducial,81
+2022,Macron,Le Pen,2022-02-01,56.0,OpinionWay-Kéa,82
+2022,Macron,Le Pen,2022-02-01,54.5,Ifop-Fiducial,82
+2022,Macron,Le Pen,2022-01-31,55.0,Harris-Interactive,83
+2022,Macron,Le Pen,2022-01-31,56.0,OpinionWay-Kéa,83
+2022,Macron,Le Pen,2022-01-31,55.0,Ifop-Fiducial,83
+2022,Macron,Le Pen,2022-01-28,56.0,OpinionWay-Kéa,86
+2022,Macron,Le Pen,2022-01-28,55.5,Ifop-Fiducial,86
+2022,Macron,Le Pen,2022-01-27,56.0,OpinionWay-Kéa,87
+2022,Macron,Le Pen,2022-01-27,56.5,Ifop-Fiducial,87
+2022,Macron,Le Pen,2022-01-26,57.0,Elabe Archived 2022-,88
+2022,Macron,Le Pen,2022-01-26,56.0,OpinionWay-Kéa,88
+2022,Macron,Le Pen,2022-01-26,56.5,Ifop-Fiducial,88
+2022,Macron,Le Pen,2022-01-25,56.0,OpinionWay-Kéa,89
+2022,Macron,Le Pen,2022-01-25,56.0,Ifop-Fiducial,89
+2022,Macron,Le Pen,2022-01-24,54.0,Harris-Interactive,90
+2022,Macron,Le Pen,2022-01-24,57.0,OpinionWay-Kéa,90
+2022,Macron,Le Pen,2022-01-24,56.0,Ifop-Fiducial,90
+2022,Macron,Le Pen,2022-01-21,57.0,OpinionWay-Kéa,93
+2022,Macron,Le Pen,2022-01-21,55.5,Ifop-Fiducial,93
+2022,Macron,Le Pen,2022-01-20,57.0,OpinionWay-Kéa,94
+2022,Macron,Le Pen,2022-01-20,54.5,Ifop-Fiducial,94
+2022,Macron,Le Pen,2022-01-19,57.0,OpinionWay-Kéa,95
+2022,Macron,Le Pen,2022-01-19,54.0,Ifop-Fiducial,95
+2022,Macron,Le Pen,2022-01-18,57.0,OpinionWay-Kéa,96
+2022,Macron,Le Pen,2022-01-18,54.5,Ifop-Fiducial,96
+2022,Macron,Le Pen,2022-01-17,56.0,OpinionWay-Kéa,97
+2022,Macron,Le Pen,2022-01-17,57.0,Ipsos,97
+2022,Macron,Le Pen,2022-01-17,55.0,Harris-Interactive,97
+2022,Macron,Le Pen,2022-01-17,55.5,Ifop-Fiducial,97
+2022,Macron,Le Pen,2022-01-14,56.0,OpinionWay-Kéa,100
+2022,Macron,Le Pen,2022-01-14,57.0,Ifop-Fiducial,100
+2022,Macron,Le Pen,2022-01-13,56.0,OpinionWay-Kéa,101
+2022,Macron,Le Pen,2022-01-13,58.0,Ifop-Fiducial,101
+2022,Macron,Le Pen,2022-01-12,56.0,OpinionWay-Kéa,102
+2022,Macron,Le Pen,2022-01-12,57.0,Ifop-Fiducial,102
+2022,Macron,Le Pen,2022-01-11,54.5,Elabe,103
+2022,Macron,Le Pen,2022-01-11,56.0,OpinionWay-Kéa,103
+2022,Macron,Le Pen,2022-01-11,57.0,Ifop-Fiducial,103
+2022,Macron,Le Pen,2022-01-10,55.0,Harris-Interactive,104
+2022,Macron,Le Pen,2022-01-10,57.0,OpinionWay-Kéa,104
+2022,Macron,Le Pen,2022-01-10,58.0,Ifop-Fiducial,104
+2022,Macron,Le Pen,2022-01-07,57.0,OpinionWay-Kéa,107
+2022,Macron,Le Pen,2022-01-06,58.0,Ipsos,108
+2022,Macron,Le Pen,2022-01-06,56.0,OpinionWay-Kéa,108
+2022,Macron,Le Pen,2022-01-05,59.0,Ifop-Fiducial,109
+2022,Macron,Le Pen,2022-01-05,57.0,OpinionWay-Kéa,109
+2022,Macron,Le Pen,2022-01-04,57.0,OpinionWay-Kéa,110
+2022,Macron,Le Pen,2022-01-03,58.0,OpinionWay-Kéa,111
+2022,Macron,Le Pen,2021-12-31,55.0,Harris-Interactive,114
+2022,Macron,Le Pen,2021-12-13,56.0,Harris-Interactive,132
+2022,Macron,Le Pen,2021-12-06,56.0,Ifop-Fiducial,139
+2022,Macron,Le Pen,2021-12-06,55.0,Harris-Interactive,139
+2022,Macron,Le Pen,2021-11-29,54.0,Harris-Interactive,146
+2022,Macron,Le Pen,2021-11-25,54.0,Ifop-Fiducial,150
+2022,Macron,Le Pen,2021-11-24,55.0,Elabe,151
+2022,Macron,Le Pen,2021-11-22,55.0,Harris-Interactive,153
+2022,Macron,Le Pen,2021-11-17,56.0,OpinionWay,158
+2022,Macron,Le Pen,2021-11-15,56.0,Harris-Interactive A,160
+2022,Macron,Le Pen,2021-11-11,58.0,Elabe,164
+2022,Macron,Le Pen,2021-11-08,55.0,Harris-Interactive,167
+2022,Macron,Le Pen,2021-11-05,56.0,Ifop-Fiducial,170
+2022,Macron,Le Pen,2021-11-02,54.0,Harris-Interactive,173
+2022,Macron,Le Pen,2021-10-27,55.0,Elabe,179
+2022,Macron,Le Pen,2021-10-25,55.0,Harris-Interactive,181
+2022,Macron,Le Pen,2021-10-20,58.0,OpinionWay,186
+2022,Macron,Le Pen,2021-10-18,54.0,Harris-Interactive,188
+2022,Macron,Le Pen,2021-10-15,56.0,Ifop-Fiducial,191
+2022,Macron,Le Pen,2021-10-11,54.0,Harris-Interactive,195
+2022,Macron,Le Pen,2021-10-06,60.0,Elabe,200
+2022,Macron,Le Pen,2021-10-04,53.0,Harris-Interactive,202
+2022,Macron,Le Pen,2021-10-01,58.0,Ifop,205
+2022,Macron,Le Pen,2021-09-27,54.0,Harris-Interactive,209
+2022,Macron,Le Pen,2021-09-23,58.0,Odoxa,213
+2022,Macron,Le Pen,2021-09-20,55.0,Harris-Interactive,216
+2022,Macron,Le Pen,2021-09-13,59.0,Elabe,223
+2022,Macron,Le Pen,2021-09-13,54.0,Harris-Interactive,223
+2022,Macron,Le Pen,2021-09-06,54.0,Harris-Interactive,230
+2022,Macron,Le Pen,2021-09-02,56.0,Ifop,234
+2022,Macron,Le Pen,2021-08-30,55.0,Harris Interactive,237
+2022,Macron,Le Pen,2021-08-23,55.0,Harris Interactive,244
+2022,Macron,Le Pen,2021-07-05,55.0,Harris Interactive,293
+2022,Macron,Le Pen,2021-07-02,57.0,Ifop,296
+2022,Macron,Le Pen,2021-06-29,60.0,Elabe,299
+2022,Macron,Le Pen,2021-07-28,55.0,Harris Interactive,270
+2022,Macron,Le Pen,2021-06-21,54.0,Harris Interactive,307
+2022,Macron,Le Pen,2021-06-14,53.0,Harris Interactive,314
+2022,Macron,Le Pen,2021-06-07,53.0,Harris Interactive,321
+2022,Macron,Le Pen,2021-05-31,54.0,Harris Interactive,328
+2022,Macron,Le Pen,2021-05-24,54.0,Harris Interactive,335
+2022,Macron,Le Pen,2021-05-20,54.0,Ifop,339
+2022,Macron,Le Pen,2021-05-17,53.0,Harris Interactive,342
+2022,Macron,Le Pen,2021-04-19,54.0,Harris Interactive,370
+2022,Macron,Le Pen,2021-04-15,56.0,Redfield & Wilton St,374
+2022,Macron,Le Pen,2021-04-15,57.0,Ipsos,374
+2022,Macron,Le Pen,2021-04-14,56.0,Elabe,375
+2022,Macron,Le Pen,2021-04-08,54.0,Ifop,381
+2022,Macron,Le Pen,2021-03-11,53.0,Ifop,409
+2022,Macron,Le Pen,2021-03-04,53.0,Harris Interactive,416
+2022,Macron,Le Pen,2021-01-28,56.0,Ipsos,451
+2022,Macron,Le Pen,2021-01-20,52.0,Harris Interactive,459
+2022,Macron,Le Pen,2020-07-03,58.0,Harris Interactive,660
+2022,Macron,Le Pen,2020-07-01,58.5,Elabe,662
+2022,Macron,Le Pen,2020-06-19,55.0,Ifop,674
+2022,Macron,Le Pen,2019-10-30,55.0,Ifop,907
+2022,Macron,Le Pen,2019-05-28,57.0,Ifop,1062
+2022,Macron,Le Pen,2019-02-02,56.0,Ifop,1177
+2022,Mélenchon,Macron,2022-04-08,43.0,Harris-Interactive,16
+2022,Mélenchon,Macron,2022-04-08,41.0,Ifop-Fiducial,16
+2022,Mélenchon,Macron,2022-04-07,42.0,BVA,17
+2022,Mélenchon,Macron,2022-04-07,42.0,Ifop-Fiducial,17
+2022,Mélenchon,Macron,2022-04-07,42.0,YouGov,17
+2022,Mélenchon,Macron,2022-04-06,46.1,AtlasIntel,18
+2022,Mélenchon,Macron,2022-04-06,40.0,Ipsos-Sopra Steria,18
+2022,Mélenchon,Macron,2022-04-06,41.0,Ifop-Fiducial,18
+2022,Mélenchon,Macron,2022-04-05,41.0,Ipsos-Sopra Steria,19
+2022,Mélenchon,Macron,2022-04-05,40.5,Ifop-Fiducial,19
+2022,Mélenchon,Macron,2022-04-04,42.0,Harris-Interactive,20
+2022,Mélenchon,Macron,2022-04-04,42.0,Ipsos-Sopra Steria,20
+2022,Mélenchon,Macron,2022-04-04,40.0,Ifop-Fiducial,20
+2022,Mélenchon,Macron,2022-04-01,42.0,Ipsos-Sopra Steria,23
+2022,Mélenchon,Macron,2022-04-01,39.5,Ifop-Fiducial,23
+2022,Mélenchon,Macron,2022-03-31,38.0,BVA,24
+2022,Mélenchon,Macron,2022-03-31,40.0,Ipsos-Sopra Steria,24
+2022,Mélenchon,Macron,2022-03-31,40.0,Ifop-Fiducial,24
+2022,Mélenchon,Macron,2022-03-30,41.0,Ifop-Fiducial,25
+2022,Mélenchon,Macron,2022-03-29,40.0,Ipsos-Sopra Steria,26
+2022,Mélenchon,Macron,2022-03-29,41.5,Ifop-Fiducial,26
+2022,Mélenchon,Macron,2022-03-28,39.0,Harris-Interactive,27
+2022,Mélenchon,Macron,2022-03-28,40.0,Ipsos-Sopra Steria,27
+2022,Mélenchon,Macron,2022-03-28,40.5,Ifop-Fiducial,27
+2022,Mélenchon,Macron,2022-03-26,38.0,Ipsos-Sopra Steria,29
+2022,Mélenchon,Macron,2022-03-25,40.0,Ifop-Fiducial,30
+2022,Mélenchon,Macron,2022-03-24,39.5,Ifop-Fiducial,31
+2022,Mélenchon,Macron,2022-03-23,36.0,BVA,32
+2022,Mélenchon,Macron,2022-03-23,39.0,Ifop-Fiducial,32
+2022,Mélenchon,Macron,2022-03-22,36.0,Ipsos-Sopra Steria,33
+2022,Mélenchon,Macron,2022-03-22,38.0,Ifop-Fiducial,33
+2022,Mélenchon,Macron,2022-03-21,37.0,Harris-Interactive,34
+2022,Mélenchon,Macron,2022-03-21,36.0,Ipsos-Sopra Steria,34
+2022,Mélenchon,Macron,2022-03-21,37.0,Ifop-Fiducial,34
+2022,Mélenchon,Macron,2022-03-19,36.0,Ipsos-Sopra Steria,36
+2022,Mélenchon,Macron,2022-03-18,34.0,Ipsos-Sopra Steria,37
+2022,Mélenchon,Macron,2022-03-18,36.0,Ifop-Fiducial,37
+2022,Mélenchon,Macron,2022-03-17,33.0,Ipsos-Sopra Steria,38
+2022,Mélenchon,Macron,2022-03-17,37.0,Ifop-Fiducial,38
+2022,Mélenchon,Macron,2022-03-16,35.0,BVA,39
+2022,Mélenchon,Macron,2022-03-16,33.5,Elabe,39
+2022,Mélenchon,Macron,2022-03-16,36.0,Ifop-Fiducial,39
+2022,Mélenchon,Macron,2022-03-15,33.0,Ipsos-Sopra Steria,40
+2022,Mélenchon,Macron,2022-03-15,35.5,Ifop-Fiducial,40
+2022,Mélenchon,Macron,2022-03-14,36.0,Harris-Interactive,41
+2022,Mélenchon,Macron,2022-03-14,35.0,Ipsos-Sopra Steria,41
+2022,Mélenchon,Macron,2022-03-14,35.0,Ifop-Fiducial,41
+2022,Mélenchon,Macron,2022-03-11,34.0,Ifop-Fiducial,44
+2022,Mélenchon,Macron,2022-03-10,34.0,Ifop-Fiducial,45
+2022,Mélenchon,Macron,2022-03-09,34.0,BVA,46
+2022,Mélenchon,Macron,2022-03-09,35.5,Ifop-Fiducial,46
+2022,Mélenchon,Macron,2022-03-08,31.5,Elabe,47
+2022,Mélenchon,Macron,2022-03-08,36.5,Ifop-Fiducial,47
+2022,Mélenchon,Macron,2022-03-07,33.0,Harris-Interactive,48
+2022,Mélenchon,Macron,2022-03-07,37.0,Ifop-Fiducial,48
+2022,Mélenchon,Macron,2022-03-03,33.0,Ipsos,52
+2022,Mélenchon,Macron,2022-02-28,37.0,Harris-Interactive,55
+2022,Mélenchon,Macron,2021-11-29,36.0,Harris-Interactive,146
+2022,Mélenchon,Macron,2021-11-22,36.0,Harris-Interactive,153
+2022,Mélenchon,Macron,2021-11-15,36.0,Harris-Interactive A,160
+2022,Mélenchon,Macron,2021-11-08,37.0,Harris-Interactive,167
+2022,Mélenchon,Macron,2021-10-30,38.0,Harris-Interactive,176
+2022,Mélenchon,Macron,2021-10-25,38.0,Harris-Interactive,181
+2022,Mélenchon,Macron,2021-10-18,38.0,Harris-Interactive,188
+2022,Mélenchon,Macron,2021-10-11,37.0,Harris-Interactive,195
+2022,Mélenchon,Macron,2021-10-04,38.0,Harris-Interactive,202
+2022,Macron,Zemmour,2022-04-08,66.0,Harris-Interactive,16
+2022,Macron,Zemmour,2022-04-08,66.0,Ifop-Fiducial,16
+2022,Macron,Zemmour,2022-04-07,66.5,Ifop-Fiducial,17
+2022,Macron,Zemmour,2022-04-07,65.0,YouGov,17
+2022,Macron,Zemmour,2022-04-06,60.8,AtlasIntel,18
+2022,Macron,Zemmour,2022-04-06,66.5,Ifop-Fiducial,18
+2022,Macron,Zemmour,2022-04-05,67.0,Ifop-Fiducial,19
+2022,Macron,Zemmour,2022-04-04,65.0,Harris-Interactive,20
+2022,Macron,Zemmour,2022-04-04,66.5,Ifop-Fiducial,20
+2022,Macron,Zemmour,2022-04-01,66.0,Ifop-Fiducial,23
+2022,Macron,Zemmour,2022-03-31,70.0,YouGov,24
+2022,Macron,Zemmour,2022-03-31,66.0,Ifop-Fiducial,24
+2022,Macron,Zemmour,2022-03-30,65.5,Ifop-Fiducial,25
+2022,Macron,Zemmour,2022-03-29,65.0,Ifop-Fiducial,26
+2022,Macron,Zemmour,2022-03-28,67.0,Harris-Interactive,27
+2022,Macron,Zemmour,2022-03-28,64.0,Ifop-Fiducial,27
+2022,Macron,Zemmour,2022-03-25,64.5,Ifop-Fiducial,30
+2022,Macron,Zemmour,2022-03-24,65.0,Ifop-Fiducial,31
+2022,Macron,Zemmour,2022-03-23,65.5,Ifop-Fiducial,32
+2022,Macron,Zemmour,2022-03-22,65.0,Ifop-Fiducial,33
+2022,Macron,Zemmour,2022-03-21,67.0,Harris-Interactive,34
+2022,Macron,Zemmour,2022-03-21,65.0,Ifop-Fiducial,34
+2022,Macron,Zemmour,2022-03-18,69.0,Ipsos-Sopra Steria,37
+2022,Macron,Zemmour,2022-03-18,66.5,Ifop-Fiducial,37
+2022,Macron,Zemmour,2022-03-17,68.0,Ipsos-Sopra Steria,38
+2022,Macron,Zemmour,2022-03-17,65.5,Ifop-Fiducial,38
+2022,Macron,Zemmour,2022-03-16,66.0,BVA,39
+2022,Macron,Zemmour,2022-03-16,68.0,Ipsos-Sopra Steria,39
+2022,Macron,Zemmour,2022-03-16,65.0,Ifop-Fiducial,39
+2022,Macron,Zemmour,2022-03-15,66.0,Ipsos-Sopra Steria,40
+2022,Macron,Zemmour,2022-03-15,66.0,Ifop-Fiducial,40
+2022,Macron,Zemmour,2022-03-14,69.0,Harris-Interactive,41
+2022,Macron,Zemmour,2022-03-14,67.0,Ipsos-Sopra Steria,41
+2022,Macron,Zemmour,2022-03-14,66.0,Ifop-Fiducial,41
+2022,Macron,Zemmour,2022-03-12,66.0,Ipsos-Sopra Steria,43
+2022,Macron,Zemmour,2022-03-11,65.0,Ifop-Fiducial,44
+2022,Macron,Zemmour,2022-03-10,66.0,Ifop-Fiducial,45
+2022,Macron,Zemmour,2022-03-09,66.0,BVA,46
+2022,Macron,Zemmour,2022-03-09,66.5,Ifop-Fiducial,46
+2022,Macron,Zemmour,2022-03-08,69.5,Elabe,47
+2022,Macron,Zemmour,2022-03-08,65.5,Ifop-Fiducial,47
+2022,Macron,Zemmour,2022-03-07,67.0,Harris-Interactive,48
+2022,Macron,Zemmour,2022-03-07,64.0,Ifop-Fiducial,48
+2022,Macron,Zemmour,2022-03-04,65.0,OpinionWay-Kéa,51
+2022,Macron,Zemmour,2022-03-04,64.5,Ifop-Fiducial,51
+2022,Macron,Zemmour,2022-03-03,65.0,Ipsos,52
+2022,Macron,Zemmour,2022-03-03,64.0,OpinionWay-Kéa,52
+2022,Macron,Zemmour,2022-03-03,63.0,Ifop-Fiducial,52
+2022,Macron,Zemmour,2022-03-02,65.0,BVA,53
+2022,Macron,Zemmour,2022-03-02,63.0,OpinionWay-Kéa,53
+2022,Macron,Zemmour,2022-03-02,63.0,Ifop-Fiducial,53
+2022,Macron,Zemmour,2022-03-01,62.0,OpinionWay-Kéa,54
+2022,Macron,Zemmour,2022-03-01,63.0,Ifop-Fiducial,54
+2022,Macron,Zemmour,2022-02-28,65.5,Elabe,55
+2022,Macron,Zemmour,2022-02-28,63.0,Harris-Interactive,55
+2022,Macron,Zemmour,2022-02-28,62.0,OpinionWay-Kéa,55
+2022,Macron,Zemmour,2022-02-28,64.0,Ifop-Fiducial,55
+2022,Macron,Zemmour,2022-02-27,63.0,Ipsos,56
+2022,Macron,Zemmour,2022-02-25,62.0,OpinionWay-Kéa,58
+2022,Macron,Zemmour,2022-02-25,62.0,Ifop-Fiducial,58
+2022,Macron,Zemmour,2022-02-24,63.0,OpinionWay-Kéa,59
+2022,Macron,Zemmour,2022-02-24,61.0,Ifop-Fiducial,59
+2022,Macron,Zemmour,2022-02-23,62.0,OpinionWay-Kéa,60
+2022,Macron,Zemmour,2022-02-23,61.5,Ifop-Fiducial,60
+2022,Macron,Zemmour,2022-02-22,66.0,Elabe,61
+2022,Macron,Zemmour,2022-02-22,62.0,OpinionWay-Kéa,61
+2022,Macron,Zemmour,2022-02-22,62.0,Ifop-Fiducial,61
+2022,Macron,Zemmour,2022-02-21,62.0,Harris-Interactive,62
+2022,Macron,Zemmour,2022-02-21,63.0,OpinionWay-Kéa,62
+2022,Macron,Zemmour,2022-02-21,62.5,Ifop-Fiducial,62
+2022,Macron,Zemmour,2022-02-18,60.0,OpinionWay,65
+2022,Macron,Zemmour,2022-02-18,62.0,Ifop-Fiducial,65
+2022,Macron,Zemmour,2022-02-17,61.0,OpinionWay-Kéa,66
+2022,Macron,Zemmour,2022-02-17,62.0,Ifop-Fiducial,66
+2022,Macron,Zemmour,2022-02-16,66.0,Odoxa,67
+2022,Macron,Zemmour,2022-02-16,64.0,Elabe,67
+2022,Macron,Zemmour,2022-02-16,61.0,OpinionWay-Kéa,67
+2022,Macron,Zemmour,2022-02-16,61.0,Ifop-Fiducial,67
+2022,Macron,Zemmour,2022-02-15,62.0,OpinionWay,68
+2022,Macron,Zemmour,2022-02-15,61.0,Ifop-Fiducial,68
+2022,Macron,Zemmour,2022-02-14,64.0,Harris-Interactive,69
+2022,Macron,Zemmour,2022-02-14,62.0,OpinionWay-Kéa,69
+2022,Macron,Zemmour,2022-02-14,61.5,Ifop-Fiducial,69
+2022,Macron,Zemmour,2022-02-11,62.0,OpinionWay,72
+2022,Macron,Zemmour,2022-02-11,61.0,Ifop-Fiducial,72
+2022,Macron,Zemmour,2022-02-10,62.0,OpinionWay-Kéa,73
+2022,Macron,Zemmour,2022-02-09,62.0,BVA,74
+2022,Macron,Zemmour,2022-02-09,61.0,OpinionWay-Kéa,74
+2022,Macron,Zemmour,2022-02-08,64.0,Elabe,75
+2022,Macron,Zemmour,2022-02-08,61.0,OpinionWay-Kéa,75
+2022,Macron,Zemmour,2022-02-07,63.0,Harris-Interactive,76
+2022,Macron,Zemmour,2022-02-07,62.0,OpinionWay-Kéa,76
+2022,Macron,Zemmour,2022-02-07,62.0,Ipsos-Sopra Steria,76
+2022,Macron,Zemmour,2022-02-04,62.0,OpinionWay-Kéa,79
+2022,Macron,Zemmour,2022-02-03,61.0,Ipsos,80
+2022,Macron,Zemmour,2022-02-03,61.0,OpinionWay-Kéa,80
+2022,Macron,Zemmour,2022-02-02,64.5,Elabe,81
+2022,Macron,Zemmour,2022-02-02,60.0,OpinionWay-Kéa,81
+2022,Macron,Zemmour,2022-02-01,61.0,OpinionWay-Kéa,82
+2022,Macron,Zemmour,2022-01-31,62.0,Harris-Interactive,83
+2022,Macron,Zemmour,2022-01-31,62.0,OpinionWay-Kéa,83
+2022,Macron,Zemmour,2022-01-28,65.0,OpinionWay-Kéa,86
+2022,Macron,Zemmour,2022-01-27,62.0,OpinionWay-Kéa,87
+2022,Macron,Zemmour,2022-01-26,63.0,OpinionWay-Kéa,88
+2022,Macron,Zemmour,2022-01-25,62.0,OpinionWay-Kéa,89
+2022,Macron,Zemmour,2022-01-24,63.0,Harris-Interactive,90
+2022,Macron,Zemmour,2022-01-24,63.0,OpinionWay-Kéa,90
+2022,Macron,Zemmour,2022-01-21,64.0,OpinionWay-Kéa,93
+2022,Macron,Zemmour,2022-01-20,62.0,OpinionWay-Kéa,94
+2022,Macron,Zemmour,2022-01-19,62.0,OpinionWay-Kéa,95
+2022,Macron,Zemmour,2022-01-18,64.0,OpinionWay-Kéa,96
+2022,Macron,Zemmour,2022-01-17,66.0,OpinionWay-Kéa,97
+2022,Macron,Zemmour,2022-01-17,63.0,Harris-Interactive,97
+2022,Macron,Zemmour,2022-01-14,65.0,OpinionWay-Kéa,100
+2022,Macron,Zemmour,2022-01-13,64.0,OpinionWay-Kéa,101
+2022,Macron,Zemmour,2022-01-12,62.0,OpinionWay-Kéa,102
+2022,Macron,Zemmour,2022-01-11,63.0,Elabe,103
+2022,Macron,Zemmour,2022-01-11,63.0,OpinionWay-Kéa,103
+2022,Macron,Zemmour,2022-01-10,61.0,Harris-Interactive,104
+2022,Macron,Zemmour,2022-01-10,64.0,OpinionWay-Kéa,104
+2022,Macron,Zemmour,2022-01-07,63.0,OpinionWay-Kéa,107
+2022,Macron,Zemmour,2022-01-06,65.0,OpinionWay-Kéa,108
+2022,Macron,Zemmour,2022-01-05,63.0,Ifop-Fiducial,109
+2022,Macron,Zemmour,2022-01-05,65.0,OpinionWay-Kéa,109
+2022,Macron,Zemmour,2022-01-04,64.0,OpinionWay-Kéa,110
+2022,Macron,Zemmour,2022-01-03,65.0,OpinionWay-Kéa,111
+2022,Macron,Zemmour,2021-12-31,62.0,Harris-Interactive,114
+2022,Macron,Zemmour,2021-12-22,66.0,OpinionWay,123
+2022,Macron,Zemmour,2021-12-20,67.0,Elabe,125
+2022,Macron,Zemmour,2021-12-13,62.0,Harris-Interactive,132
+2022,Macron,Zemmour,2021-12-06,63.0,Ifop-Fiducial,139
+2022,Macron,Zemmour,2021-12-06,62.0,Harris-Interactive,139
+2022,Macron,Zemmour,2021-11-29,60.0,Harris-Interactive,146
+2022,Macron,Zemmour,2021-11-22,59.0,Harris-Interactive,153
+2022,Macron,Zemmour,2021-11-15,59.0,Harris-Interactive A,160
+2022,Macron,Zemmour,2021-11-11,65.0,Elabe,164
+2022,Macron,Zemmour,2021-11-08,58.0,Harris-Interactive,167
+2022,Macron,Zemmour,2021-11-05,59.0,Ifop-Fiducial,170
+2022,Macron,Zemmour,2021-11-02,57.0,Harris-Interactive,173
+2022,Macron,Zemmour,2021-10-27,61.0,Elabe,179
+2022,Macron,Zemmour,2021-10-25,58.0,Harris-Interactive,181
+2022,Macron,Zemmour,2021-10-18,57.0,Harris-Interactive,188
+2022,Macron,Zemmour,2021-10-15,60.0,Ifop,191
+2022,Macron,Zemmour,2021-10-11,57.0,Harris-Interactive,195
+2022,Macron,Zemmour,2021-10-06,63.0,Elabe,200
+2022,Macron,Zemmour,2021-10-04,55.0,Harris-Interactive,202
+2022,Macron,Pécresse,2022-04-08,65.0,Harris-Interactive,16
+2022,Macron,Pécresse,2022-04-08,64.0,Ifop-Fiducial,16
+2022,Macron,Pécresse,2022-04-07,64.0,Ifop-Fiducial,17
+2022,Macron,Pécresse,2022-04-07,67.0,YouGov,17
+2022,Macron,Pécresse,2022-04-06,65.9,AtlasIntel,18
+2022,Macron,Pécresse,2022-04-06,64.0,Ifop-Fiducial,18
+2022,Macron,Pécresse,2022-04-05,63.5,Ifop-Fiducial,19
+2022,Macron,Pécresse,2022-04-04,62.0,Harris-Interactive,20
+2022,Macron,Pécresse,2022-04-04,64.0,Ifop-Fiducial,20
+2022,Macron,Pécresse,2022-04-01,65.0,Ifop-Fiducial,23
+2022,Macron,Pécresse,2022-03-31,70.0,YouGov,24
+2022,Macron,Pécresse,2022-03-31,64.5,Ifop-Fiducial,24
+2022,Macron,Pécresse,2022-03-30,64.0,Ifop-Fiducial,25
+2022,Macron,Pécresse,2022-03-29,63.5,Ifop-Fiducial,26
+2022,Macron,Pécresse,2022-03-28,67.0,Harris-Interactive,27
+2022,Macron,Pécresse,2022-03-28,63.0,Ifop-Fiducial,27
+2022,Macron,Pécresse,2022-03-25,63.0,Ifop-Fiducial,30
+2022,Macron,Pécresse,2022-03-24,63.0,Ifop-Fiducial,31
+2022,Macron,Pécresse,2022-03-23,63.0,Ifop-Fiducial,32
+2022,Macron,Pécresse,2022-03-22,63.5,Ifop-Fiducial,33
+2022,Macron,Pécresse,2022-03-21,66.0,Harris-Interactive,34
+2022,Macron,Pécresse,2022-03-21,63.0,Ifop-Fiducial,34
+2022,Macron,Pécresse,2022-03-18,67.0,Ipsos-Sopra Steria,37
+2022,Macron,Pécresse,2022-03-18,64.0,Ifop-Fiducial,37
+2022,Macron,Pécresse,2022-03-17,66.0,Ipsos-Sopra Steria,38
+2022,Macron,Pécresse,2022-03-17,63.0,Ifop-Fiducial,38
+2022,Macron,Pécresse,2022-03-16,63.0,Ifop-Fiducial,39
+2022,Macron,Pécresse,2022-03-15,63.0,Ifop-Fiducial,40
+2022,Macron,Pécresse,2022-03-14,68.0,Harris-Interactive,41
+2022,Macron,Pécresse,2022-03-14,63.0,Ipsos-Sopra Steria,41
+2022,Macron,Pécresse,2022-03-14,63.0,Ifop-Fiducial,41
+2022,Macron,Pécresse,2022-03-11,62.5,Ifop-Fiducial,44
+2022,Macron,Pécresse,2022-03-10,62.0,Ifop-Fiducial,45
+2022,Macron,Pécresse,2022-03-09,64.0,BVA,46
+2022,Macron,Pécresse,2022-03-09,62.0,Ifop-Fiducial,46
+2022,Macron,Pécresse,2022-03-08,61.5,Ifop-Fiducial,47
+2022,Macron,Pécresse,2022-03-07,67.0,Harris-Interactive,48
+2022,Macron,Pécresse,2022-03-07,61.0,Ifop-Fiducial,48
+2022,Macron,Pécresse,2022-03-04,59.0,OpinionWay-Kéa,51
+2022,Macron,Pécresse,2022-03-04,60.5,Ifop-Fiducial,51
+2022,Macron,Pécresse,2022-03-03,64.0,Ipsos,52
+2022,Macron,Pécresse,2022-03-03,58.0,OpinionWay-Kéa,52
+2022,Macron,Pécresse,2022-03-03,60.0,Ifop-Fiducial,52
+2022,Macron,Pécresse,2022-03-02,61.0,BVA,53
+2022,Macron,Pécresse,2022-03-02,57.0,OpinionWay-Kéa,53
+2022,Macron,Pécresse,2022-03-02,61.0,Ifop-Fiducial,53
+2022,Macron,Pécresse,2022-03-01,56.0,OpinionWay-Kéa,54
+2022,Macron,Pécresse,2022-03-01,60.5,Ifop-Fiducial,54
+2022,Macron,Pécresse,2022-02-28,61.0,Harris-Interactive,55
+2022,Macron,Pécresse,2022-02-28,56.0,OpinionWay-Kéa,55
+2022,Macron,Pécresse,2022-02-28,59.5,Ifop-Fiducial,55
+2022,Macron,Pécresse,2022-02-27,59.0,Ipsos,56
+2022,Macron,Pécresse,2022-02-25,55.0,OpinionWay-Kéa,58
+2022,Macron,Pécresse,2022-02-25,58.0,Ifop-Fiducial,58
+2022,Macron,Pécresse,2022-02-24,56.0,OpinionWay-Kéa,59
+2022,Macron,Pécresse,2022-02-24,57.5,Ifop-Fiducial,59
+2022,Macron,Pécresse,2022-02-23,56.0,OpinionWay-Kéa,60
+2022,Macron,Pécresse,2022-02-23,58.0,Ifop-Fiducial,60
+2022,Macron,Pécresse,2022-02-22,55.0,OpinionWay-Kéa,61
+2022,Macron,Pécresse,2022-02-22,57.0,Ifop-Fiducial,61
+2022,Macron,Pécresse,2022-02-21,57.0,Harris-Interactive,62
+2022,Macron,Pécresse,2022-02-21,55.0,OpinionWay-Kéa,62
+2022,Macron,Pécresse,2022-02-21,56.0,Ifop-Fiducial,62
+2022,Macron,Pécresse,2022-02-18,54.0,OpinionWay-Kéa,65
+2022,Macron,Pécresse,2022-02-18,56.0,Ifop-Fiducial,65
+2022,Macron,Pécresse,2022-02-17,54.0,OpinionWay-Kéa,66
+2022,Macron,Pécresse,2022-02-17,56.0,Ifop-Fiducial,66
+2022,Macron,Pécresse,2022-02-16,59.0,Odoxa,67
+2022,Macron,Pécresse,2022-02-16,58.0,Elabe,67
+2022,Macron,Pécresse,2022-02-16,54.0,OpinionWay-Kéa,67
+2022,Macron,Pécresse,2022-02-16,56.0,Ifop-Fiducial,67
+2022,Macron,Pécresse,2022-02-15,54.0,OpinionWay-Kéa,68
+2022,Macron,Pécresse,2022-02-15,56.5,Ifop-Fiducial,68
+2022,Macron,Pécresse,2022-02-14,57.0,Harris-Interactive,69
+2022,Macron,Pécresse,2022-02-14,54.0,OpinionWay-Kéa,69
+2022,Macron,Pécresse,2022-02-14,56.5,Ifop-Fiducial,69
+2022,Macron,Pécresse,2022-02-11,53.0,OpinionWay-Kéa,72
+2022,Macron,Pécresse,2022-02-11,56.0,Ifop-Fiducial,72
+2022,Macron,Pécresse,2022-02-10,53.0,OpinionWay-Kéa,73
+2022,Macron,Pécresse,2022-02-10,55.0,Ifop-Fiducial,73
+2022,Macron,Pécresse,2022-02-09,56.0,BVA,74
+2022,Macron,Pécresse,2022-02-09,53.0,OpinionWay-Kéa,74
+2022,Macron,Pécresse,2022-02-09,54.5,Ifop-Fiducial,74
+2022,Macron,Pécresse,2022-02-08,54.0,Elabe,75
+2022,Macron,Pécresse,2022-02-08,53.0,OpinionWay-Kéa,75
+2022,Macron,Pécresse,2022-02-08,54.5,Ifop-Fiducial,75
+2022,Macron,Pécresse,2022-02-07,55.0,Harris-Interactive,76
+2022,Macron,Pécresse,2022-02-07,54.0,OpinionWay-Kéa,76
+2022,Macron,Pécresse,2022-02-07,55.0,Ifop-Fiducial,76
+2022,Macron,Pécresse,2022-02-07,54.0,Ipsos-Sopra Steria,76
+2022,Macron,Pécresse,2022-02-04,53.0,OpinionWay-Kéa,79
+2022,Macron,Pécresse,2022-02-04,56.0,Ifop-Fiducial,79
+2022,Macron,Pécresse,2022-02-03,53.0,Ipsos,80
+2022,Macron,Pécresse,2022-02-03,53.0,OpinionWay-Kéa,80
+2022,Macron,Pécresse,2022-02-03,55.0,Ifop-Fiducial,80
+2022,Macron,Pécresse,2022-02-02,55.5,Elabe,81
+2022,Macron,Pécresse,2022-02-02,52.0,OpinionWay-Kéa,81
+2022,Macron,Pécresse,2022-02-02,54.0,Ifop-Fiducial,81
+2022,Macron,Pécresse,2022-02-01,52.0,OpinionWay-Kéa,82
+2022,Macron,Pécresse,2022-02-01,53.0,Ifop-Fiducial,82
+2022,Macron,Pécresse,2022-01-31,54.0,Harris-Interactive,83
+2022,Macron,Pécresse,2022-01-31,52.0,OpinionWay-Kéa,83
+2022,Macron,Pécresse,2022-01-31,54.0,Ifop-Fiducial,83
+2022,Macron,Pécresse,2022-01-28,53.0,OpinionWay-Kéa,86
+2022,Macron,Pécresse,2022-01-28,54.5,Ifop-Fiducial,86
+2022,Macron,Pécresse,2022-01-27,53.0,OpinionWay-Kéa,87
+2022,Macron,Pécresse,2022-01-27,54.5,Ifop-Fiducial,87
+2022,Macron,Pécresse,2022-01-26,52.0,Elabe Archived 2022-,88
+2022,Macron,Pécresse,2022-01-26,54.0,OpinionWay-Kéa,88
+2022,Macron,Pécresse,2022-01-26,54.5,Ifop-Fiducial,88
+2022,Macron,Pécresse,2022-01-25,54.0,OpinionWay-Kéa,89
+2022,Macron,Pécresse,2022-01-25,54.5,Ifop-Fiducial,89
+2022,Macron,Pécresse,2022-01-24,54.0,Harris-Interactive,90
+2022,Macron,Pécresse,2022-01-24,54.0,OpinionWay-Kéa,90
+2022,Macron,Pécresse,2022-01-24,55.0,Ifop-Fiducial,90
+2022,Macron,Pécresse,2022-01-21,53.0,OpinionWay-Kéa,93
+2022,Macron,Pécresse,2022-01-21,55.0,Ifop-Fiducial,93
+2022,Macron,Pécresse,2022-01-20,53.0,OpinionWay-Kéa,94
+2022,Macron,Pécresse,2022-01-20,54.5,Ifop-Fiducial,94
+2022,Macron,Pécresse,2022-01-19,54.0,OpinionWay-Kéa,95
+2022,Macron,Pécresse,2022-01-19,54.0,Ifop-Fiducial,95
+2022,Macron,Pécresse,2022-01-18,54.0,OpinionWay-Kéa,96
+2022,Macron,Pécresse,2022-01-18,53.0,Ifop-Fiducial,96
+2022,Macron,Pécresse,2022-01-17,54.0,OpinionWay-Kéa,97
+2022,Macron,Pécresse,2022-01-17,54.0,Ipsos,97
+2022,Macron,Pécresse,2022-01-17,54.0,Harris-Interactive,97
+2022,Macron,Pécresse,2022-01-17,53.0,Ifop-Fiducial,97
+2022,Macron,Pécresse,2022-01-14,54.0,OpinionWay-Kéa,100
+2022,Macron,Pécresse,2022-01-14,53.5,Ifop-Fiducial,100
+2022,Macron,Pécresse,2022-01-13,54.0,OpinionWay-Kéa,101
+2022,Macron,Pécresse,2022-01-13,53.5,Ifop-Fiducial,101
+2022,Macron,Pécresse,2022-01-12,54.0,OpinionWay-Kéa,102
+2022,Macron,Pécresse,2022-01-12,53.5,Ifop-Fiducial,102
+2022,Macron,Pécresse,2022-01-11,50.0,Elabe,103
+2022,Macron,Pécresse,2022-01-11,54.0,OpinionWay-Kéa,103
+2022,Macron,Pécresse,2022-01-11,53.0,Ifop-Fiducial,103
+2022,Macron,Pécresse,2022-01-10,52.0,Harris-Interactive,104
+2022,Macron,Pécresse,2022-01-10,54.0,OpinionWay-Kéa,104
+2022,Macron,Pécresse,2022-01-10,54.0,Ifop-Fiducial,104
+2022,Macron,Pécresse,2022-01-07,52.0,OpinionWay-Kéa,107
+2022,Macron,Pécresse,2022-01-06,55.0,Ipsos,108
+2022,Macron,Pécresse,2022-01-06,52.0,OpinionWay-Kéa,108
+2022,Macron,Pécresse,2022-01-05,55.0,Ifop-Fiducial,109
+2022,Macron,Pécresse,2022-01-05,53.0,OpinionWay-Kéa,109
+2022,Macron,Pécresse,2022-01-04,53.0,OpinionWay-Kéa,110
+2022,Macron,Pécresse,2022-01-03,54.0,OpinionWay-Kéa,111
+2022,Macron,Pécresse,2021-12-31,51.0,Harris-Interactive,114
+2022,Macron,Pécresse,2021-12-20,51.0,Elabe,125
+2022,Macron,Pécresse,2021-12-15,54.0,OpinionWay,130
+2022,Macron,Pécresse,2021-12-13,51.0,Harris-Interactive,132
+2022,Macron,Pécresse,2021-12-09,51.0,Odoxa,136
+2022,Macron,Pécresse,2021-12-07,48.0,Elabe,138
+2022,Macron,Pécresse,2021-12-06,52.0,Ifop-Fiducial,139
+2022,Macron,Pécresse,2021-12-06,53.0,Harris-Interactive,139
+2022,Macron,Pécresse,2021-11-29,59.0,Harris-Interactive,146
+2022,Macron,Pécresse,2021-11-22,58.0,Harris-Interactive,153
+2022,Macron,Pécresse,2021-11-15,58.0,Harris-Interactive A,160
+2022,Macron,Pécresse,2021-11-08,57.0,Harris-Interactive,167
+2022,Macron,Pécresse,2021-11-05,55.0,Ifop-Fiducial,170
+2022,Macron,Pécresse,2021-10-30,57.0,Harris-Interactive,176
+2022,Macron,Pécresse,2021-10-25,58.0,Harris-Interactive,181
+2022,Macron,Pécresse,2021-10-18,57.0,Harris-Interactive,188
+2022,Macron,Pécresse,2021-10-11,56.0,Harris-Interactive,195
+2022,Macron,Pécresse,2021-10-04,57.0,Harris-Interactive,202
+2022,Macron,Pécresse,2021-10-01,59.0,Ifop,205
+2022,Macron,Pécresse,2021-09-02,50.0,Ifop,234
+2022,Macron,Bertrand,2021-11-22,54.0,Harris-Interactive,153
+2022,Macron,Bertrand,2021-11-29,55.0,Harris-Interactive,146
+2022,Macron,Bertrand,2021-11-15,54.0,Harris-Interactive A,160
+2022,Macron,Bertrand,2021-11-11,55.0,Elabe,164
+2022,Macron,Bertrand,2021-11-08,55.0,Harris-Interactive,167
+2022,Macron,Bertrand,2021-11-05,51.0,Ifop-Fiducial,170
+2022,Macron,Bertrand,2021-10-30,54.0,Harris-Interactive,176
+2022,Macron,Bertrand,2021-10-25,54.0,Harris-Interactive,181
+2022,Macron,Bertrand,2021-10-18,53.0,Harris-Interactive,188
+2022,Macron,Bertrand,2021-10-15,50.0,Ifop-Fiducial,191
+2022,Macron,Bertrand,2021-10-11,52.0,Harris-Interactive,195
+2022,Macron,Bertrand,2021-10-06,53.0,Elabe,200
+2022,Macron,Bertrand,2021-10-04,51.0,Harris-Interactive,202
+2022,Macron,Bertrand,2021-10-01,51.0,Ifop,205
+2022,Macron,Bertrand,2021-09-23,53.0,Odoxa,213
+2022,Macron,Bertrand,2021-09-13,52.0,Elabe,223
+2022,Macron,Bertrand,2021-09-02,47.0,Ifop,234
+2022,Macron,Bertrand,2021-07-02,48.0,Ifop,296
+2022,Macron,Bertrand,2021-05-20,51.0,Ifop,339
+2022,Macron,Bertrand,2021-04-15,52.0,Ipsos,374
+2022,Bertrand,Le Pen,2021-10-01,62.0,Ifop,205
+2022,Bertrand,Le Pen,2021-09-02,60.0,Ifop,234
+2022,Bertrand,Le Pen,2021-07-02,61.0,Ifop,296
+2022,Bertrand,Le Pen,2021-05-20,60.0,Ifop,339
+2022,Bertrand,Le Pen,2021-04-15,61.0,Ipsos,374
+2022,Bertrand,Le Pen,2021-04-10,59.0,Ifop,379
+2022,Bertrand,Le Pen,2021-03-11,57.0,Ifop,409

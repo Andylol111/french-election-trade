@@ -3,7 +3,10 @@
 Data and calculations for a trade on French against German ten-year bonds around the presidential
 election of April 2027. Prices are of 23 December 2026.
 
-The report is in [`report`](report/pre-work-Bridgewater-AndreHeid.pdf).
+Two versions of the report are in `report`:
+
+- [Short version](report/pre-work-Bridgewater-AndreHeid-short.pdf), four pages
+- [Full version](report/pre-work-Bridgewater-AndreHeid.pdf), five pages
 
 ## The trade
 
@@ -14,12 +17,15 @@ The report is in [`report`](report/pre-work-Bridgewater-AndreHeid.pdf).
 
 ## Running it
 
+    git clone https://github.com/Andylol111/french-election-trade.git
+    cd french-election-trade
     pip install -r requirements.txt
     cd src
     python run_all.py
 
 It takes about ten seconds and rewrites everything in `results`. Random seeds are fixed, so the
-numbers come out the same each time.
+numbers come out the same each time. Tested with Python 3.13 and the versions in
+`requirements.txt`.
 
 | Script | What it does |
 |---|---|
@@ -30,6 +36,26 @@ numbers come out the same each time.
 | `market_view.py` | What is priced in: the election, and Mélenchon's chance |
 | `hedge.py` | The cost of puts against a Mélenchon win, and early exit rules |
 | `figures.py` | The seven figures |
+| `report_numbers.py` | Recomputes each number quoted in the reports |
+
+## Where each number comes from
+
+[`results/report_numbers.csv`](results/report_numbers.csv) lists each calculated number in the
+reports, the value the code gives, and the file it comes from. Numbers taken from others, such as
+the deficit forecasts, are in the footnotes of the reports.
+
+| Short version | Full version | Made from |
+|---|---|---|
+| Figure 1, gaps | Figure 1, France and Belgium only | `data/yields.csv` |
+| Figure 2, what is priced in | | `results/priced_in.csv`, `betting.csv`, `options.csv` |
+| Figure 3, four endings | Figure 2 | `results/by_winner.csv` |
+| Figure 4, simulated gap | Figure 3 | `src/simulation.py` |
+| Figure 5, simulated results | Figure 4 | `results/simulations.csv` |
+| Figure 6, past votes | Figure 5 | `results/past_votes.csv`, `french_presidential_votes.csv` |
+| Figure 7, if the assumptions are wrong | Figure 6 | `src/simulation.py`, `results/risk.csv` |
+| Table 2, past votes | Table 2 | `results/backtest.csv` |
+
+The figures are in `results/figures`.
 
 ## Results
 

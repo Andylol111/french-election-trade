@@ -1,0 +1,47 @@
+number,in the report,calculated,source
+"Gap today, bp",144,144.22,data/yields.csv
+"Gap over the summer, June to August average, bp",78,77.9,data/yields.csv
+"Gap in August, average, bp",nearly doubles,82.98,data/yields.csv
+"Gap in October, average, bp",nearly doubles,147.71,data/yields.csv
+"Belgium's gap today, bp",103,103.39,data/yields.csv
+"Italy's gap today, bp",107,106.69,data/yields.csv
+"French gap in 2017, before round 1, bp",63,63.0,data/yields.csv
+"French gap in 2017, day after round 1, bp",43,43.3,data/yields.csv
+"French gap in 2024, before round 1, bp",81,81.5,data/yields.csv
+"French gap in 2024, day after round 2, bp",65,64.9,data/yields.csv
+"Mélenchon reaches the runoff, %",51,50.56,src/election.py
+"Mélenchon wins, %",3.4,3.44,results/by_winner.csv
+"His chance in the runoff in the model, %",about 2,2.19,src/election.py
+"His chance in the runoff used, %",7,7.0,src/election.py
+"Le Pen wins if he is out, %",32,32.17,src/election.py
+"Le Pen reaches the runoff, %",all but guaranteed,100.0,src/election.py
+"His 2022 result above his December polls, points",12,12.08,results/election_past.csv
+"Largest miss of early runoff polls, points",5.5,5.5,results/runoff_poll_misses.csv
+"Betting markets, Mélenchon, %",8.9,8.9,results/betting.csv
+"Average result, 170bp, EUR m",0.36,0.36,results/by_winner.csv
+"Makes money, 170bp, %",80,79.5,results/by_winner.csv
+"Mélenchon wins, 170bp, EUR m",about -7,-7.46,results/by_winner.csv
+"Average result, 185bp, EUR m",0.50,0.5,results/by_winner.csv
+"Makes money, 185bp, %",85,84.7,results/by_winner.csv
+"Mélenchon wins, 185bp, EUR m",about -7,-7.18,results/by_winner.csv
+"Gap after round 1 if he is out, bp",114,114.42,src/simulation.py
+"Average without the second purchase, EUR m",0.28,0.28,src/simulation.py
+"Down more than EUR 0.5m before round 1, % of runs",about 15,14.95,src/simulation.py
+"Moderate wins at 100bp, EUR m",almost half,1.09,src/simulation.py
+"Moderate wins at 123bp, EUR m",almost half,0.62,src/simulation.py
+"Chance of his win at which the trade earns nothing, 170bp, %",8 to 10,7.8,results/risk.csv
+"Chance of his win at which the trade earns nothing, 185bp, %",8 to 10,9.7,results/risk.csv
+"Loss if he wins, worst 1 in 10, EUR m",9.5,-9.52,results/risk.csv
+"Loss if he wins, best 1 in 10, EUR m",5,-4.99,results/risk.csv
+"Cost of the puts, EUR m",0.28,0.28,results/hedge.csv
+"Part of the loss removed by the puts, lowest, %",40,38.14,results/hedge.csv
+"Part of the loss removed by the puts, highest, %",60,57.32,results/hedge.csv
+"Result when closed at 200bp, EUR m",about -1,-1.05,results/early_exit.csv
+"His poll at which the trade stops paying, %",40,40.4,results/early_exit.csv
+"All with a feared outcome: average, EUR m",0.09,0.09,results/backtest.csv
+"Fear already in the price: average, EUR m",0.31,0.31,results/backtest.csv
+"Little or no fear in the price: average, EUR m",0.03,0.03,results/backtest.csv
+"Last four French presidential votes: average, EUR m",0.01,0.01,results/backtest.csv
+"Result in 2017, EUR m",0.16,0.16,results/french_presidential_votes.csv
+"Result in 2022, EUR m",-0.32,-0.32,results/french_presidential_votes.csv
+"Second purchase on 18 runoffs, usual moves",lost on average,-0.44,results/tests.csv

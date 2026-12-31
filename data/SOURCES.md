@@ -1,6 +1,6 @@
 # Sources
 
-The LSEG and Eurex prices are licensed. Do not publish them.
+The LSEG and Eurex prices belong to their owners and are licensed. They are not free to reuse.
 
 | File | Contents | Source |
 |---|---|---|

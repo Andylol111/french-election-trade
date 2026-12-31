@@ -24,6 +24,8 @@ number,in the report,calculated,source
 "Average result, 185bp, EUR m",0.50,0.5,results/by_winner.csv
 "Makes money, 185bp, %",85,84.7,results/by_winner.csv
 "Mélenchon wins, 185bp, EUR m",about -7,-7.18,results/by_winner.csv
+"Value of one basis point on EUR 25m, EUR","about 20,000",19600.0,src/common.py
+"Yield difference earned to 21 May on EUR 25m, EUR m",0.15,0.15,src/common.py
 "Gap after round 1 if he is out, bp",114,114.42,src/simulation.py
 "Average without the second purchase, EUR m",0.28,0.28,src/simulation.py
 "Down more than EUR 0.5m before round 1, % of runs",about 15,14.95,src/simulation.py

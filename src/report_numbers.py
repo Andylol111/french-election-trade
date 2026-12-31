@@ -74,7 +74,11 @@ def trade(run, odds):
                   100 * by.loc["All runs", f"makes money, {j}bp"], source),
                  (f"Mélenchon wins, {j}bp, EUR m", "about -7",
                   by.loc["Mélenchon wins", f"average, {j}bp"], source)]
-    rows += [("Gap after round 1 if he is out, bp", "114", after, "src/simulation.py"),
+    rows += [("Value of one basis point on EUR 25m, EUR", "about 20,000", SIZE * DURATION * 100,
+              "src/common.py"),
+             ("Yield difference earned to 21 May on EUR 25m, EUR m", "0.15",
+              SIZE * GAP_NOW / 1e4 * 149 / 365, "src/common.py"),
+             ("Gap after round 1 if he is out, bp", "114", after, "src/simulation.py"),
              ("Average without the second purchase, EUR m", "0.28", first.mean(),
               "src/simulation.py"),
              ("Down more than EUR 0.5m before round 1, % of runs", "about 15", 100 * dip,

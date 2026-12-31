@@ -1,4 +1,4 @@
-"""Step 6. The seven figures, black and white."""
+"""Step 7. The seven figures, black and white."""
 import datetime as dt
 
 import matplotlib.dates as mdates

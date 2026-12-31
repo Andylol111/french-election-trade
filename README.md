@@ -28,6 +28,7 @@ numbers come out the same each time.
 | `simulation.py` | 40,000 elections and the result of the trade in each |
 | `backtest.py` | The first purchase on 24 past votes, and four tests |
 | `market_view.py` | What is priced in: the election, and Mélenchon's chance |
+| `hedge.py` | The cost of puts against a Mélenchon win, and early exit rules |
 | `figures.py` | The seven figures |
 
 ## Results
